@@ -9,7 +9,9 @@
   },
   "scripts": {
     "validate": "tsx scripts/validate.ts",
-    "validate:fixtures": "tsx scripts/validate.ts --mode fixtures"
+    "validate:fixtures": "tsx scripts/validate.ts --mode fixtures",
+    "compose": "tsx scripts/compose.ts --mode samples",
+    "compose:drift": "tsx scripts/compose.ts --mode drift"
   },
   "devDependencies": {
     "@types/node": "^22.10.0",

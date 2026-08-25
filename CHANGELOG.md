@@ -47,3 +47,8 @@ Version numbers follow Semantic Versioning: https://semver.org/
   - `naming/` data files derived deterministically by `scripts/derive-naming.ts`; `data/overrides.json`: 11 curated cells from the golden set.
   - `scripts/name-check.ts` verification: 189/200 raw (94.5%), 200/200 with overrides, zero duplicate titles across the 10,000 combination space.
   - Naming schema updated to the hierarchical keying. Noted as `draft`.
+- 0.1.0 — Milestone M6, composition rules:
+  - `docs/compose.md`: compilation order, fragment budgets, universal tail, requirement identifiers (`RLT-*`), determinism and drift rules.
+  - `scripts/compose.ts`: deterministic compiler (render, samples, drift modes).
+  - Three reference compilations in `samples/compiled/`.
+  - Drift test: 10,000/10,000 combinations byte-identical. Noted as `draft`.

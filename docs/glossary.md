@@ -52,7 +52,11 @@ The rules that apply to this document and every other document:
 | ADR | Abbreviation of `decision record`. | |
 | Milestone | A planned unit of work with defined deliverables, acceptance criteria, and one approval gate. | |
 | Prohibited term | A term listed in the style guide that MUST NOT appear in prose. | See `docs/style-guide.md`, section 4. |
-| Requirement identifier | A stable code that references one documented requirement. Format: `RLT-<SCOPE>-<NUMBER>`. Example: `RLT-ROLE-01`. | Introduced in milestone M6. |
+| Requirement identifier | A stable code that references one documented requirement. Format: `RLT-<SCOPE>-<NUMBER>`. Example: `RLT-ROLE-01`. | Defined in `docs/compose.md`. |
+| Compiled agent | The working set for one role-tool-vertical combination: system prompt, tool schema, title, and metadata. | See `docs/compose.md`. |
+| Composition | The deterministic production of a compiled agent from catalog data. | See `docs/compose.md`. |
+| Universal tail | The fixed closing text of every compiled prompt. It states the reporting and verification rules. | See `docs/compose.md`. |
+| Drift test | The verification that two compilations of the same state produce identical bytes. | Run as `npm run compose:drift`. |
 | Registry | The platform system that stores and serves the catalog. | Platform layer. Out of scope for this repository. |
 | Language model | A machine-learning model that produces text. Abbreviation: LLM. | |
 | JSON | JavaScript Object Notation. The file format for all catalog data. | |

@@ -49,10 +49,10 @@ Each standard is documented, normative, and enforced at review time.
 
 | Item | Value |
 | --- | --- |
-| Current milestone | M5 — naming data and golden set |
+| Current milestone | M6 — composition rules |
 | Current version | 0.1.0 |
 | Repository status | `draft` — pending review approval |
-| Next milestone | M6 — composition rules |
+| Next milestone | M7 — validation harness |
 
 Milestone order: M0 foundation, M1 schemas, M2 tools data, M3 roles data, M4 verticals data, M5 naming data, M6 composition rules, M7 validation harness, M8 field reference (`docs/catalog-details.md`), M9 release.
 
