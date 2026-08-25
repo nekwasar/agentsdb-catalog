@@ -49,10 +49,10 @@ Each standard is documented, normative, and enforced at review time.
 
 | Item | Value |
 | --- | --- |
-| Current milestone | M7 — validation harness |
+| Current milestone | M8 — field reference (`docs/catalog-details.md`) |
 | Current version | 0.1.0 |
 | Repository status | `draft` — pending review approval |
-| Next milestone | M8 — field reference (`docs/catalog-details.md`) |
+| Next milestone | M9 — release |
 
 Milestone order:
 

@@ -57,3 +57,7 @@ Version numbers follow Semantic Versioning: https://semver.org/
   - Unified check battery `npm run check`. The battery has 12 checks for content, style, schema, naming, coverage, determinism, and type safety.
   - `scripts/coverage.ts` (full 10,000-combination coverage), `scripts/diff.ts` (snapshot change detection), `scripts/sample-report.ts` (8 representative compilations).
   - Snapshot baseline under `samples/state/`. Noted as `draft`.
+- 0.1.0 — Milestone M8, field reference (`docs/catalog-details.md`):
+  - Single self-contained reference. It covers architecture, field tables for all five data shapes, the enumerated registry, the naming procedure, and composition.
+  - It also covers the command set, the check battery, the gates, and the deferred scope.
+  - Glossary term `check battery` added. Noted as `draft`.

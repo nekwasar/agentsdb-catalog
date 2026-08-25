@@ -58,6 +58,7 @@ The rules that apply to this document and every other document:
 | Composition | The deterministic production of a compiled agent from catalog data. | See `docs/compose.md`. |
 | Universal tail | The fixed closing text of every compiled prompt. It states the reporting and verification rules. | See `docs/compose.md`. |
 | Drift test | The verification that two compilations of the same state produce identical bytes. | Run as `npm run compose:drift`. |
+| Check battery | The set of automated checks run by `npm run check`. | See `docs/catalog-details.md`, section 7. |
 | Registry | The platform system that stores and serves the catalog. | Platform layer. Out of scope for this repository. |
 | Language model | A machine-learning model that produces text. Abbreviation: LLM. | |
 | JSON | JavaScript Object Notation. The file format for all catalog data. | |
