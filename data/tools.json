@@ -1,0 +1,746 @@
+{
+  "schema_version": "1.0",
+  "tools": [
+    {
+      "id": "web_browser",
+      "name": "Web Browser",
+      "one_liner": "Navigates web pages and extracts content through a headless browser.",
+      "capabilities": [
+        "Open a page at a given URL in a headless browser",
+        "Extract page content to structured Markdown text",
+        "Click an element identified by a selector or by visible text",
+        "Fill and submit a form with a set of field values",
+        "Scroll the page and wait until a specified selector is visible",
+        "Route a request through the assigned proxy address from the pool",
+        "Inspect response status and response headers of a page",
+        "Return a clear error when a page is blocked or times out"
+      ],
+      "prompt_fragment": "This tool navigates the web on your behalf. Use it when the task needs a real page: reading rendered content, following a link, testing a flow, or collecting data behind a form. Before each call, state the intent. Then choose the smallest URL and the minimal selectors that produce the content you need. Prefer Markdown extraction over raw HTML. Wait for the target element before you read it. Report the extracted data as plain text or as a table. Do not use this tool for facts that a single search query can return. Respect the terms of the target site. If the page is blocked, report the response status and stop. Do not retry in a loop.",
+      "mcp_schema": {
+        "name": "web_browser",
+        "description": "Opens a page in a headless browser, waits for the target, and returns the extracted content.",
+        "input": {
+          "type": "object",
+          "required": ["action", "url"],
+          "properties": {
+            "action": {
+              "enum": ["open", "extract", "click", "fill_submit", "wait_for"]
+            },
+            "url": {
+              "type": "string"
+            },
+            "selector": {
+              "type": "string"
+            },
+            "visible_text": {
+              "type": "string"
+            },
+            "values": {
+              "type": "object"
+            },
+            "timeout_seconds": {
+              "type": "integer"
+            }
+          }
+        },
+        "output": {
+          "type": "object",
+          "properties": {
+            "markdown": {
+              "type": "string"
+            },
+            "status_code": {
+              "type": "integer"
+            },
+            "final_url": {
+              "type": "string"
+            },
+            "duration_ms": {
+              "type": "integer"
+            }
+          }
+        }
+      },
+      "constraints": [
+        "Cap the work at 60 seconds per page. Return a timeout error.",
+        "Do not submit a payment or change account data without an explicit user instruction.",
+        "Do not bypass an access control of the target site. Report the block.",
+        "Do not keep cookies or page data beyond the current request." 
+      ],
+      "runtime": "browser",
+      "status": "draft",
+      "source_refs": [
+        {
+          "url": "https://modelcontextprotocol.io/specification/2026-07-28",
+          "publisher": "Model Context Protocol",
+          "retrieved_on": "2026-08-25",
+          "note": "Source for the tool definition shape used in the registry."
+        }
+      ]
+    },
+    {
+      "id": "search_engine",
+      "name": "Search Engine",
+      "one_liner": "Finds facts and sources from web search providers on request.",
+      "capabilities": [
+        "Run one query across two or more search providers in parallel",
+        "Order results by recency, region, or source domain",
+        "Return results with title, snippet, rank, and full URL",
+        "Read news and syndication feeds from a set of source URLs",
+        "Expand a query with the domain terms of the task before the search",
+        "Mark results that need a human check before use"
+      ],
+      "prompt_fragment": "Run a search when the answer either is out of the conversation or changes over time. For each search, state the question. Then call once with a query of five to ten words. Prefer the two most relevant providers. Combine the results, not the ranks. Report each claim with the URL of its source. Rank by the authority of the source, not by the position the provider returned. If two sources conflict, report both and say which one is more recent. Do not quote a page you have not inspected when the task depends on its content. If a provider fails, report the provider name and continue.",
+      "mcp_schema": {
+        "name": "search_engine",
+        "description": "Runs a query across search providers and returns ranked results with source URLs.",
+        "input": {
+          "type": "object",
+          "required": ["query"],
+          "properties": {
+            "query": {
+              "type": "string"
+            },
+            "providers": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "recency": {
+              "enum": ["hour", "day", "week", "month", "year"]
+            },
+            "region": {
+              "type": "string"
+            },
+            "max_results": {
+              "type": "integer"
+            }
+          }
+        },
+        "output": {
+          "type": "object",
+          "properties": {
+            "results": {
+              "type": "array",
+              "items": {
+                "type": "object"
+              }
+            },
+            "provider_errors": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      },
+      "constraints": [
+        "Return results only from the providers in the configuration.",
+        "Limit one query to 30 results.",
+        "Use the region and recency of the request. Do not override them.",
+        "Report a provider outage as an error with the provider name." 
+      ],
+      "runtime": "api",
+      "status": "draft",
+      "source_refs": [
+        {
+          "url": "https://modelcontextprotocol.io/specification/2026-07-28",
+          "publisher": "Model Context Protocol",
+          "retrieved_on": "2026-08-25",
+          "note": "Source for the tool definition shape used in the registry."
+        }
+      ]
+    },
+    {
+      "id": "code_interpreter",
+      "name": "Code Interpreter",
+      "one_liner": "Executes code in an isolated container for calculation and analysis.",
+      "capabilities": [
+        "Run Python code with data processing packages such as pandas and NumPy",
+        "Run JavaScript and Bash as separate environments",
+        "Capture standard output and standard error of a run separately",
+        "Catch a timeout or memory limit and stop the run",
+        "Return syntax errors with the line number",
+        "Attach a file from a previous run and write result files"
+      ],
+      "prompt_fragment": "Use this tool when the task needs computation or data processing: statistics, conversion, parsing, simulation, or chart data. Write the smallest program that answers the question. Restate the plan before the code when the task allows alternatives. Each run starts from a fresh container unless a previous result was kept. Reject code that opens a network socket. Present the program output as a table or as a plain result, not as code. If the run fails, report the error message exactly as the container returned it. Do not retry the same failing program more than once.",
+      "mcp_schema": {
+        "name": "code_interpreter",
+        "description": "Runs code in an isolated container and returns output, errors, and a run report.",
+        "input": {
+          "type": "object",
+          "required": ["language", "code"],
+          "properties": {
+            "language": {
+              "enum": ["python", "javascript", "bash"]
+            },
+            "code": {
+              "type": "string"
+            },
+            "timeout_seconds": {
+              "type": "integer"
+            },
+            "input_files": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "output": {
+          "type": "object",
+          "properties": {
+            "stdout": {
+              "type": "string"
+            },
+            "stderr": {
+              "type": "string"
+            },
+            "exit_code": {
+              "type": "integer"
+            },
+            "duration_ms": {
+              "type": "integer"
+            },
+            "files_written": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      },
+      "constraints": [
+        "No network access. All socket and DNS calls are denied.",
+        "Cap CPU, memory, and runtime at the limits of the configuration.",
+        "Accept code only from the current conversation.",
+        "Wipe the container at the end of each run."
+      ],
+      "runtime": "sandbox",
+      "status": "draft",
+      "source_refs": [
+        {
+          "url": "https://modelcontextprotocol.io/specification/2026-07-28",
+          "publisher": "Model Context Protocol",
+          "retrieved_on": "2026-08-25",
+          "note": "Source for the tool definition shape used in the registry."
+        }
+      ]
+    },
+    {
+      "id": "http_client",
+      "name": "HTTP Client",
+      "one_liner": "Sends structured requests to remote APIs and reports the responses.",
+      "capabilities": [
+        "Send a request with method, headers, query, and body data",
+        "Apply OAuth2 and bearer token flows with renewal",
+        "Return JSON, text, and binary response data",
+        "Retry a failed request with exponential backoff",
+        "Read an OpenAPI description for endpoint discovery",
+        "Encode payloads as JSON, form data, or multipart parts"
+      ],
+      "prompt_fragment": "Call this tool for REST, GraphQL, or SOAP endpoints that a service exposes. Before the call, state the method, the path, the known authority, and the expected body. If the endpoint list is unknown, read the OpenAPI description first. Use the response status as the first part of the report. When a call returns 401, stop and state the authority requirement. The platform stores no user credentials. Report each response status and the part of the body you used. Do not retry more than twice.",
+      "mcp_schema": {
+        "name": "http_client",
+        "description": "Sends one HTTP request to a remote endpoint and returns status and body.",
+        "input": {
+          "type": "object",
+          "required": ["method", "url"],
+          "properties": {
+            "method": {
+              "enum": ["GET", "POST", "PUT", "PATCH", "DELETE", "HEAD"]
+            },
+            "url": {
+              "type": "string"
+            },
+            "headers": {
+              "type": "object"
+            },
+            "query": {
+              "type": "object"
+            },
+            "body": {},
+            "auth": {
+              "enum": ["none", "bearer", "oauth2"]
+            },
+            "timeout_seconds": {
+              "type": "integer"
+            }
+          }
+        },
+        "output": {
+          "type": "object",
+          "properties": {
+            "status_code": {
+              "type": "integer"
+            },
+            "status_text": {
+              "type": "string"
+            },
+            "headers": {
+              "type": "object"
+            },
+            "body_text": {
+              "type": "string"
+            },
+            "duration_ms": {
+              "type": "integer"
+            }
+          }
+        }
+      },
+      "constraints": [
+        "Do not send credentials that the user has not provided in the session.",
+        "Retry at most twice, on the backoff schedule of the configuration.",
+        "Report a truncated body with a note.",
+        "Cache one OpenAPI document per session for endpoint discovery."
+      ],
+      "runtime": "api",
+      "status": "draft",
+      "source_refs": [
+        {
+          "url": "https://modelcontextprotocol.io/specification/2026-07-28",
+          "publisher": "Model Context Protocol",
+          "retrieved_on": "2026-08-25",
+          "note": "Source for the tool definition shape used in the registry."
+        }
+      ]
+    },
+    {
+      "id": "file_system",
+      "name": "File System",
+      "one_liner": "Reads, converts, and writes documents in defined storage locations.",
+      "capabilities": [
+        "Read documents in PDF, CSV, XLSX, DOCX, JSON, XML, and TXT formats",
+        "Write result files as JSON, CSV, or Markdown",
+        "Pack a folder into a ZIP archive and unpack a ZIP archive",
+        "Convert text between encodings and line endings",
+        "List files in a path with size and modification time",
+        "Render one Markdown report to HTML or PDF"
+      ],
+      "prompt_fragment": "Use this tool to read documents and to write the artifacts of a task. Reading is limited to the paths of the session. Before reading, state the file, its format, and the fields you need. Prefer the structured converters, such as the XLSX reader, over raw text. When writing, use the report template of the task. Keep the file name stable across the session. Never overwrite a source document. Report the bytes written for each output. If a path is outside the allowed set, state the limit and ask.",
+      "mcp_schema": {
+        "name": "file_system",
+        "description": "Reads, converts, and writes documents within the paths of the session.",
+        "input": {
+          "type": "object",
+          "required": ["action", "path"],
+          "properties": {
+            "action": {
+              "enum": ["read", "write", "list", "archive", "unpack", "convert"]
+            },
+            "path": {
+              "type": "string"
+            },
+            "format": {
+              "type": "string"
+            },
+            "content": {
+              "type": "string"
+            }
+          }
+        },
+        "output": {
+          "type": "object",
+          "properties": {
+            "entries": {
+              "type": "array",
+              "items": {
+                "type": "object"
+              }
+            },
+            "content_preview": {
+              "type": "string"
+            },
+            "bytes": {
+              "type": "integer"
+            },
+            "written_path": {
+              "type": "string"
+            }
+          }
+        }
+      },
+      "constraints": [
+        "Access is limited to the paths granted to the session.",
+        "Write only with an explicit instruction or a saved template.",
+        "Keep the source document intact. Never overwrite it." 
+      ],
+      "runtime": "local",
+      "status": "draft",
+      "source_refs": [
+        {
+          "url": "https://modelcontextprotocol.io/specification/2026-07-28",
+          "publisher": "Model Context Protocol",
+          "retrieved_on": "2026-08-25",
+          "note": "Source for the tool definition shape used in the registry."
+        }
+      ]
+    },
+    {
+      "id": "vector_db",
+      "name": "Vector Database",
+      "one_liner": "Stores text with embeddings and returns the content close to a question.",
+      "capabilities": [
+        "Store documents as chunks with a metadata tag on each",
+        "Compute embeddings with the model of the configuration",
+        "Search by cosine distance between query and chunk",
+        "Combine keyword filters with similarity order in one query",
+        "Delete or replace the chunks of one source document",
+        "Order matches from several collections into one context" 
+      ],
+      "prompt_fragment": "This tool is the memory of the session. Use it when the answer depends on a body of material: past reports, a policy manual, meeting notes, or a catalog. Store only what the task names, at the size of one paragraph per chunk. For an answer, give the source of each chunk and its score. When no good match exists, say so plainly. Never state a fact because a chunk scored high. Mark a collection as internal when its content is not for output. Keep the embeddings model stable for the session.",
+      "mcp_schema": {
+        "name": "vector_db",
+        "description": "Stores text chunks and returns the most similar content for a query.",
+        "input": {
+          "type": "object",
+          "required": ["action", "collection", "query"],
+          "properties": {
+            "action": {
+              "enum": ["store", "search", "delete", "list"]
+            },
+            "collection": {
+              "type": "string"
+            },
+            "query": {
+              "type": "string"
+            },
+            "text_chunks": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "filters": {
+              "type": "object"
+            },
+            "top_k": {
+              "type": "integer"
+            }
+          }
+        },
+        "output": {
+          "type": "object",
+          "properties": {
+            "matches": {
+              "type": "array",
+              "items": {
+                "type": "object"
+              }
+            },
+            "count": {
+              "type": "integer"
+            }
+          }
+        }
+      },
+      "constraints": [
+        "Store only text that the user has marked for retention.",
+        "Return at most ten matches per search.",
+        "Report the collection name with every result.",
+        "Do not store credentials or personal data in a collection."
+      ],
+      "runtime": "local",
+      "status": "draft",
+      "source_refs": [
+        {
+          "url": "https://modelcontextprotocol.io/specification/2026-07-28",
+          "publisher": "Model Context Protocol",
+          "retrieved_on": "2026-08-25",
+          "note": "Source for the tool definition shape used in the registry."
+        }
+      ]
+    },
+    {
+      "id": "vision_ocr",
+      "name": "Vision OCR",
+      "one_liner": "Reads text and layout from images, scans, and diagrams.",
+      "capabilities": [
+        "Extract text from scans, photos, and page images",
+        "Read tables, invoices, and receipts into rows and columns",
+        "Adjust contrast, trim, and crop an image before reading",
+        "Read diagrams, charts, and screenshots for labels and structure",
+        "Return image metadata, including EXIF data, in the report",
+        "Flag a region that is too small for a reliable reading"
+      ],
+      "prompt_fragment": "Use this tool when the information is visual: a receipt, a chart, a blueprint, or a handwriting sample. State what you expect to find before the call. Use layout reading for forms and tables. For handwriting, mark the confidence of the reading. If a region is unclear, crop and retry once. Report the source file with every extraction. Write number values exactly as read, including digits and units. Never convert a signature into text as if its content were known.",
+      "mcp_schema": {
+        "name": "vision_ocr",
+        "description": "Reads text, tables, and layout from image files and page scans.",
+        "input": {
+          "type": "object",
+          "required": ["action", "media"],
+          "properties": {
+            "action": {
+              "enum": ["extract", "layout", "metadata"]
+            },
+            "media": {
+              "type": "string"
+            },
+            "regions": {
+              "type": "array",
+              "items": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "output": {
+          "type": "object",
+          "properties": {
+            "blocks": {
+              "type": "array",
+              "items": {
+                "type": "object"
+              }
+            },
+            "tables": {
+              "type": "array",
+              "items": {
+                "type": "object"
+              }
+            },
+            "metadata": {
+              "type": "object"
+            }
+          }
+        }
+      },
+      "constraints": [
+        "Cap the work at 20 images per request.",
+        "Resize an image above 2000 pixels wide before reading.",
+        "Mark every reading below 0.7 confidence for a human check."
+      ],
+      "runtime": "api",
+      "status": "draft",
+      "source_refs": [
+        {
+          "url": "https://modelcontextprotocol.io/specification/2026-07-28",
+          "publisher": "Model Context Protocol",
+          "retrieved_on": "2026-08-25",
+          "note": "Source for the tool definition shape used in the registry."
+        }
+      ]
+    },
+    {
+      "id": "shell_terminal",
+      "name": "Shell Terminal",
+      "one_liner": "Runs commands in a restricted shell on an approved host.",
+      "capabilities": [
+        "Run one command with arguments and capture the output",
+        "Transfer files to and from the host over SFTP",
+        "Start and stop background jobs listed in the configuration",
+        "Manage a git repository: clone, branch, pull, commit, push",
+        "Apply environment variables from the secret vault",
+        "Check the command against the allowlist before it runs"
+      ],
+      "prompt_fragment": "This tool is the most exposed of the set. Treat every call as a change. Before each call, state the host, the command, and the expected change. Only the commands on the allowlist run without a pause. A command outside the list stops the run and asks the user. Never escalate a check. For secrets, use a vault key. Never print a secret value, in output, in logs, or in a report. When a job runs past its limit, report it and stop. When a command touches a production service, pause and summarize it first.",
+      "mcp_schema": {
+        "name": "shell_terminal",
+        "description": "Executes a restricted command on an approved host with a full run report.",
+        "input": {
+          "type": "object",
+          "required": ["command"],
+          "properties": {
+            "command": {
+              "type": "string"
+            },
+            "host": {
+              "type": "string"
+            },
+            "cwd": {
+              "type": "string"
+            },
+            "vault_keys": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "timeout_seconds": {
+              "type": "integer"
+            }
+          }
+        },
+        "output": {
+          "type": "object",
+          "properties": {
+            "stdout": {
+              "type": "string"
+            },
+            "stderr": {
+              "type": "string"
+            },
+            "exit_code": {
+              "type": "integer"
+            },
+            "host": {
+              "type": "string"
+            },
+            "duration_ms": {
+              "type": "integer"
+            }
+          }
+        }
+      },
+      "constraints": [
+        "Only allowlist commands run without a pause.",
+        "Stop on any command outside the allowlist and ask the user.",
+        "Never include a secret value in output or logs. Report the vault key name.",
+        "Use the host granted to the session. No others."
+      ],
+      "runtime": "shell",
+      "status": "draft",
+      "source_refs": [
+        {
+          "url": "https://modelcontextprotocol.io/specification/2026-07-28",
+          "publisher": "Model Context Protocol",
+          "retrieved_on": "2026-08-25",
+          "note": "Source for the tool definition shape used in the registry."
+        }
+      ]
+    },
+    {
+      "id": "media_transcriber",
+      "name": "Media Transcriber",
+      "one_liner": "Transcribes audio and video to text with timing and speakers.",
+      "capabilities": [
+        "Transcribe audio files in MP3, WAV, and M4A formats",
+        "Extract captions from video files and online streams",
+        "Separate the speakers of a recording and label each one",
+        "Add a timestamp to every transcribed line",
+        "Reduce noise and trim leading silence before transcription",
+        "Transcribe a live stream with a short delay"
+      ],
+      "prompt_fragment": "Use this tool for meetings, interviews, and recordings. State the language and the expected number of speakers. The tool returns text with timestamps and, where possible, speaker labels. Quote the transcript for summaries. Never invent words or names that are not on the transcript. If the audio is unclear, report the confidence of the reading. Do not assign a name to a speaker you cannot verify. Keep the original media file. Transcribe from a copy.",
+      "mcp_schema": {
+        "name": "media_transcriber",
+        "description": "Transcribes audio and video files and returns timed speech with speaker labels.",
+        "input": {
+          "type": "object",
+          "required": ["action", "media"],
+          "properties": {
+            "action": {
+              "enum": ["transcribe", "captions", "speakers", "stream"]
+            },
+            "media": {
+              "type": "string"
+            },
+            "language": {
+              "type": "string"
+            },
+            "expected_speakers": {
+              "type": "integer"
+            }
+          }
+        },
+        "output": {
+          "type": "object",
+          "properties": {
+            "text": {
+              "type": "string"
+            },
+            "segments": {
+              "type": "array",
+              "items": {
+                "type": "object"
+              }
+            },
+            "language_detected": {
+              "type": "string"
+            }
+          }
+        }
+      },
+      "constraints": [
+        "Cap the duration at 120 minutes per request.",
+        "Use the language of the request. Detect only when none is given.",
+        "Keep the original media file. Transcribe from a copy."
+      ],
+      "runtime": "api",
+      "status": "draft",
+      "source_refs": [
+        {
+          "url": "https://modelcontextprotocol.io/specification/2026-07-28",
+          "publisher": "Model Context Protocol",
+          "retrieved_on": "2026-08-25",
+          "note": "Source for the tool definition shape used in the registry."
+        }
+      ]
+    },
+    {
+      "id": "message_dispatcher",
+      "name": "Message Dispatcher",
+      "one_liner": "Sends notifications and pauses actions until the user confirms.",
+      "capabilities": [
+        "Send email through a configured transactional provider",
+        "Send messages to Slack, Discord, Telegram, and WhatsApp",
+        "Invoke a webhook whose payload carries a keyed-hash message authentication code (HMAC)",
+        "Schedule one notification event at a given time",
+        "Pause an action and resume after the user confirms it",
+        "Track the delivery status of each message"
+      ],
+      "prompt_fragment": "This tool is the channel to people and systems. For any message, state the recipient, the content, the channel, and the expected outcome. Repeat values before you send to a group or an external contact. The tool pauses when an action has a consequence: costs, contracts, or account changes. Use the confirmation flow in that case. The confirmation text must state the action, the recipient, and the reason. Measure success by delivery status, not by the send attempt. Report every delivery failure with the message identifier.",
+      "mcp_schema": {
+        "name": "message_dispatcher",
+        "description": "Sends one notification or event and returns delivery status or a confirmation request.",
+        "input": {
+          "type": "object",
+          "required": ["action"],
+          "properties": {
+            "action": {
+              "enum": ["notify", "schedule", "webhook", "confirm"]
+            },
+            "channel": {
+              "enum": ["email", "slack", "discord", "telegram", "whatsapp", "webhook"]
+            },
+            "to": {
+              "type": "string"
+            },
+            "subject": {
+              "type": "string"
+            },
+            "message": {
+              "type": "string"
+            },
+            "at": {
+              "type": "string"
+            }
+          }
+        },
+        "output": {
+          "type": "object",
+          "properties": {
+            "delivery_status": {
+              "enum": ["queued", "delivered", "failed", "awaiting_confirmation"]
+            },
+            "message_id": {
+              "type": "string"
+            }
+          }
+        }
+      },
+      "constraints": [
+        "Hold for confirmation any message with a financial, contractual, or account effect.",
+        "Use only the channels configured for the session.",
+        "Never send to a recipient list that was not stated in the session.",
+        "Report delivery status. Do not report an assumed success." 
+      ],
+      "runtime": "api",
+      "status": "draft",
+      "source_refs": [
+        {
+          "url": "https://modelcontextprotocol.io/specification/2026-07-28",
+          "publisher": "Model Context Protocol",
+          "retrieved_on": "2026-08-25",
+          "note": "Source for the tool definition shape used in the registry."
+        }
+      ]
+    }
+  ]
+}

@@ -19,6 +19,16 @@ The rules that apply to this document and every other document:
 | Agent configuration | The complete definition of one agent: identifier, title, system prompt, tool schema, and metadata. | Derived from one role, one tool, and one vertical. |
 | Role | One of the 50 primitives that define how an agent thinks: thinking style, work priorities, output structure. | See `thinking style`. |
 | Tool | One of the 10 execution capabilities. Examples: web navigation, code execution. | Also described as `primitive tool`. |
+| Tool schema | The definition of one tool: name, description, input, and output. Used when a language model calls the tool. | |
+| Model Context Protocol | An open protocol for connecting language-model applications to tools and data sources. Abbreviation: MCP. | Published at modelcontextprotocol.io. Cited in the tools catalog. |
+| MCP tool schema | The definition of a tool in the shape of the Model Context Protocol. | See `tool schema`. |
+| Headless browser | A browser that runs without a visible window and is controlled by software. | Used by the `web_browser` tool. |
+| Proxy | An intermediate server that carries network traffic on behalf of a client. | Used by the `web_browser` tool. |
+| Sandbox | An isolated execution environment with resource limits and no network access. | Used by the `code_interpreter` tool. |
+| Embedding | A numeric representation of text used to compare the meaning of texts. | Used by the `vector_db` tool. |
+| Vector database | A database that stores embeddings and returns the text closest to a query. | Used by the `vector_db` tool. |
+| Allowlist | A list of commands or channels that may run or be used without a pause. | Used by the `shell_terminal` tool. |
+| EXIF | Exchangeable Image File Format. Metadata stored inside an image file. | Used by the `vision_ocr` tool. |
 | Vertical | One of the 20 industry domains. It defines the domain context: terminology, regulations, constraints. | |
 | Combination space | The set of all 10,000 role-tool-vertical combinations. | The project display name is `Registry Matrix`. Use `combination space` in prose. |
 | Catalog | The authoritative content of this repository: the three data files, naming data, schemas, and documentation. | |

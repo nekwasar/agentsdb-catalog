@@ -30,3 +30,6 @@ Version numbers follow Semantic Versioning: https://semver.org/
   - Decision record ADR-0002 (validation approach).
   - Governance-metadata fields in every entry (`status`, `last_reviewed_by`, `source_refs`).
   - Cross-reference checks: identifier uniqueness, tool affinity, override combinations, golden-set pairs. Noted as `draft`.
+- 0.1.0 — Milestone M2, tools catalog data (`data/tools.json`):
+  - Ten tool entries, each with capabilities, prompt fragment, MCP tool schema, constraints, runtime, and governance metadata.
+  - Glossary additions for tooling vocabulary (MCP, headless browser, sandbox, embedding, allowlist, EXIF; 10 entries). Noted as `draft`.
