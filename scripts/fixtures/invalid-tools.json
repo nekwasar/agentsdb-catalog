@@ -1,0 +1,20 @@
+{
+  "schema_version": "1.0",
+  "tools": [
+    {
+      "id": "web_browser",
+      "name": "Web Browser",
+      "one_liner": "Navigates pages and extracts content from the web.",
+      "capabilities": ["Open a page in a headless browser"],
+      "prompt_fragment": "This tool controls a headless browser. Use it to open pages, wait for content, and extract text. Use the given instructions per call and report results as plain data.",
+      "mcp_schema": {
+        "name": "web_browser",
+        "description": "Navigates a page and extracts content from the web.",
+        "output": { "type": "object" }
+      },
+      "constraints": ["The tool must not execute client-side scripts that are not required for navigation."],
+      "runtime": "cloud",
+      "status": "draft"
+    }
+  ]
+}

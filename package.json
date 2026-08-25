@@ -1,0 +1,21 @@
+{
+  "name": "agentsdb-catalog",
+  "version": "0.1.0",
+  "private": true,
+  "description": "AgentsDB catalog definition layer: schemas, catalog data, naming data, and documentation.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "validate": "tsx scripts/validate.ts",
+    "validate:fixtures": "tsx scripts/validate.ts --mode fixtures"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "ajv": "^8.17.1",
+    "ajv-formats": "^3.0.1",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}

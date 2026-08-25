@@ -1,0 +1,141 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://agentsdb.co/schemas/naming.schema.json",
+  "title": "Naming data",
+  "description": "Validates each naming data file. A file matches exactly one of the three shapes.",
+  "oneOf": [
+    {
+      "$ref": "#/$defs/templatesFile"
+    },
+    {
+      "$ref": "#/$defs/nounsFile"
+    },
+    {
+      "$ref": "#/$defs/suffixesFile"
+    }
+  ],
+  "$defs": {
+    "templatesFile": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["schema_version", "tool_templates"],
+      "properties": {
+        "schema_version": {
+          "$ref": "common.json#/$defs/schemaVersion"
+        },
+        "tool_templates": {
+          "description": "Title templates per tool. Each template uses both placeholders: {vertical_noun} and {role_suffix}.",
+          "type": "object",
+          "propertyNames": {
+            "$ref": "common.json#/$defs/idString"
+          },
+          "additionalProperties": {
+            "type": "array",
+            "minItems": 1,
+            "maxItems": 8,
+            "items": {
+              "type": "string",
+              "minLength": 10,
+              "maxLength": 160,
+              "pattern": "\\{vertical_noun\\}.*\\{role_suffix\\}|\\{role_suffix\\}.*\\{vertical_noun\\}"
+            }
+          }
+        }
+      }
+    },
+    "nounsFile": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["schema_version", "vertical_nouns"],
+      "properties": {
+        "schema_version": {
+          "$ref": "common.json#/$defs/schemaVersion"
+        },
+        "vertical_nouns": {
+          "description": "Domain noun phrases per vertical.",
+          "type": "object",
+          "propertyNames": {
+            "$ref": "common.json#/$defs/idString"
+          },
+          "additionalProperties": {
+            "type": "array",
+            "minItems": 1,
+            "maxItems": 10,
+            "uniqueItems": true,
+            "items": {
+              "type": "string",
+              "minLength": 2,
+              "maxLength": 80
+            }
+          }
+        }
+      }
+    },
+    "suffixesFile": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["schema_version", "role_suffixes"],
+      "properties": {
+        "schema_version": {
+          "$ref": "common.json#/$defs/schemaVersion"
+        },
+        "role_suffixes": {
+          "description": "Title suffixes per role.",
+          "type": "object",
+          "propertyNames": {
+            "$ref": "common.json#/$defs/idString"
+          },
+          "additionalProperties": {
+            "type": "array",
+            "minItems": 1,
+            "maxItems": 4,
+            "uniqueItems": true,
+            "items": {
+              "type": "string",
+              "minLength": 4,
+              "maxLength": 120
+            }
+          }
+        }
+      }
+    },
+    "goldenSet": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["schema_version", "role_id", "expected"],
+      "properties": {
+        "schema_version": {
+          "$ref": "common.json#/$defs/schemaVersion"
+        },
+        "role_id": {
+          "$ref": "common.json#/$defs/idString"
+        },
+        "expected": {
+          "description": "Expected titles for all ten tools in all twenty verticals, for one role.",
+          "type": "array",
+          "minItems": 200,
+          "maxItems": 200,
+          "uniqueItems": true,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["tool_id", "vertical_id", "title"],
+            "properties": {
+              "tool_id": {
+                "$ref": "common.json#/$defs/idString"
+              },
+              "vertical_id": {
+                "$ref": "common.json#/$defs/idString"
+              },
+              "title": {
+                "type": "string",
+                "minLength": 10,
+                "maxLength": 160
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

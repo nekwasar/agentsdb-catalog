@@ -1,0 +1,23 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+
+# Node.js (used by the validation harness in later milestones)
+node_modules/
+dist/
+coverage/
+npm-debug.log*
+pnpm-debug.log*
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+
+# Temporary files
+tmp/
+*.tmp

@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "overrides": [
+    {
+      "combination": {
+        "role_id": "project-strategist",
+        "tool_id": "web_browser"
+      },
+      "title": "A Replacement Title For The Generated Value",
+      "summary": "This entry omits the vertical identifier and the reason.",
+      "status": "draft",
+      "origin": "an unknown key"
+    },
+    {
+      "combination": {
+        "role_id": "project-strategist",
+        "tool_id": "web_browser",
+        "vertical_id": "saas-cloud"
+      },
+      "title": 17,
+      "summary": "This entry uses a number as title and an invalid review position.",
+      "reason": "To verify type strictness.",
+      "status": "rejected"
+    }
+  ]
+}

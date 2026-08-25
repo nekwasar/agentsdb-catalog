@@ -1,0 +1,87 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://agentsdb.co/schemas/overrides.schema.json",
+  "title": "Overrides",
+  "description": "Official values that replace generated values for a specific role-tool-vertical combination.",
+  "$ref": "#/$defs/file",
+  "$defs": {
+    "file": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["schema_version", "overrides"],
+      "properties": {
+        "schema_version": {
+          "$ref": "common.json#/$defs/schemaVersion"
+        },
+        "overrides": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/override"
+          }
+        }
+      }
+    },
+    "override": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["combination", "title", "summary", "reason", "status"],
+      "properties": {
+        "combination": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["role_id", "tool_id", "vertical_id"],
+          "properties": {
+            "role_id": {
+              "$ref": "common.json#/$defs/idString"
+            },
+            "tool_id": {
+              "$ref": "common.json#/$defs/idString"
+            },
+            "vertical_id": {
+              "$ref": "common.json#/$defs/idString"
+            }
+          }
+        },
+        "title": {
+          "type": "string",
+          "minLength": 10,
+          "maxLength": 160
+        },
+        "summary": {
+          "type": "string",
+          "minLength": 30,
+          "maxLength": 300
+        },
+        "reason": {
+          "description": "Why the generated value is replaced.",
+          "type": "string",
+          "minLength": 10,
+          "maxLength": 300
+        },
+        "status": {
+          "$ref": "common.json#/$defs/status"
+        },
+        "last_reviewed_by": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 80
+        },
+        "source_refs": {
+          "$ref": "common.json#/$defs/sourceRefList"
+        }
+      },
+      "if": {
+        "properties": {
+          "status": {
+            "not": {
+              "const": "draft"
+            }
+          }
+        }
+      },
+      "then": {
+        "required": ["last_reviewed_by"]
+      }
+    }
+  }
+}

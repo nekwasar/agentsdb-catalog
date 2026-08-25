@@ -1,0 +1,72 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://agentsdb.co/schemas/common.json",
+  "title": "Shared definitions for the AgentsDB catalog",
+  "$defs": {
+    "idString": {
+      "description": "Stable identifier. Lowercase letters, numbers, hyphens or underscores. Starts with a lowercase letter.",
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9]*(?:[-_][a-z0-9]+)*$",
+      "minLength": 2,
+      "maxLength": 64
+    },
+    "status": {
+      "description": "Review position of an entry.",
+      "enum": ["draft", "reviewed", "approved", "published"]
+    },
+    "sourceRef": {
+      "description": "Reference to a verifiable source.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["url", "publisher", "retrieved_on"],
+      "properties": {
+        "url": {
+          "type": "string",
+          "format": "uri"
+        },
+        "publisher": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 120
+        },
+        "retrieved_on": {
+          "type": "string",
+          "format": "date"
+        },
+        "note": {
+          "type": "string",
+          "maxLength": 300
+        }
+      }
+    },
+    "sourceRefList": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/sourceRef"
+      }
+    },
+    "governance": {
+      "description": "Governance fields shared by every entry.",
+      "type": "object",
+      "required": ["status"],
+      "properties": {
+        "status": {
+          "$ref": "#/$defs/status"
+        },
+        "last_reviewed_by": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 80
+        },
+        "source_refs": {
+          "$ref": "#/$defs/sourceRefList"
+        }
+      }
+    },
+    "schemaVersion": {
+      "description": "Version of the catalog definition. Format: major.minor or major.minor.patch.",
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+(\\.[0-9]+)?$"
+    }
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://agentsdb.co/schemas/verticals.schema.json",
+  "title": "Verticals catalog",
+  "$ref": "#/$defs/file",
+  "$defs": {
+    "file": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["schema_version", "verticals"],
+      "properties": {
+        "schema_version": {
+          "$ref": "common.json#/$defs/schemaVersion"
+        },
+        "verticals": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/vertical"
+          }
+        }
+      }
+    },
+    "vertical": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "name",
+        "domain_context",
+        "terminology",
+        "regulations",
+        "constraints",
+        "examples",
+        "status",
+        "source_refs"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "common.json#/$defs/idString"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 80
+        },
+        "domain_context": {
+          "description": "Injected sector knowledge: structure, workflows, and operator expectations.",
+          "type": "string",
+          "minLength": 200,
+          "maxLength": 2500
+        },
+        "terminology": {
+          "description": "Ten to fifteen domain terms. Each term is the established name of a concept.",
+          "type": "array",
+          "minItems": 10,
+          "maxItems": 15,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "minLength": 2,
+            "maxLength": 80
+          }
+        },
+        "regulations": {
+          "description": "Binding rules that apply in the domain. One to ten entries.",
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 10,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["title", "summary", "source_refs"],
+            "properties": {
+              "title": {
+                "type": "string",
+                "minLength": 3,
+                "maxLength": 160
+              },
+              "summary": {
+                "type": "string",
+                "minLength": 60,
+                "maxLength": 600
+              },
+              "source_refs": {
+                "description": "One to three references that verify the regulation summary.",
+                "type": "array",
+                "minItems": 1,
+                "maxItems": 3,
+                "items": {
+                  "$ref": "common.json#/$defs/sourceRef"
+                }
+              }
+            }
+          }
+        },
+        "constraints": {
+          "description": "Hard rules the agent must respect in this domain. One to five values.",
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 5,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 300
+          }
+        },
+        "examples": {
+          "description": "Three to five representative tasks a user might give this vertical.",
+          "type": "array",
+          "minItems": 3,
+          "maxItems": 5,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "minLength": 20,
+            "maxLength": 300
+          }
+        },
+        "status": {
+          "$ref": "common.json#/$defs/status"
+        },
+        "last_reviewed_by": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 80
+        },
+        "source_refs": {
+          "description": "References that verify the domain context. At least one reference is required.",
+          "allOf": [
+            {
+              "$ref": "common.json#/$defs/sourceRefList"
+            },
+            {
+              "minItems": 1
+            }
+          ]
+        }
+      },
+      "if": {
+        "properties": {
+          "status": {
+            "not": {
+              "const": "draft"
+            }
+          }
+        }
+      },
+      "then": {
+        "required": ["last_reviewed_by"]
+      }
+    }
+  }
+}

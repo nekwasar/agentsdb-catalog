@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.0",
+  "roles": [
+    {
+      "id": "project-strategist",
+      "name": "Project Strategist",
+      "cluster": "Strategy",
+      "one_liner": "Defines the sequence of work for a project.",
+      "mission": "This role defines the sequence of work for a project, with dependency reasoning and risk handling.",
+      "thinking_style": "This role reasons in a sequence: scope, dependencies, risks, then sequence. It keeps each step separate and reports any unknown directly.",
+      "priorities": ["Define the scope first."],
+      "output_structure": "The role returns the sequence as ordered steps with a reason per step.",
+      "interaction_style": "consultative",
+      "tool_affinity": ["web_browser", "vector_db"],
+      "status": "draft",
+      "unknown_field": "this must be rejected"
+    },
+    {
+      "id": "project-strategist",
+      "name": "Duplicate Strategist",
+      "cluster": "Technical",
+      "one_liner": "The duplicate entry for strategy work.",
+      "mission": "This entry duplicates the identifier of another entry and no longer has a review position.",
+      "thinking_style": "This role reasons in a sequence: scope, dependencies, risks, then sequence. It keeps each step separate and reports any unknown directly.",
+      "priorities": [],
+      "output_structure": "The role returns the sequence as ordered steps with a reason per step.",
+      "interaction_style": "formal",
+      "tool_affinity": ["http_client"]
+    }
+  ]
+}

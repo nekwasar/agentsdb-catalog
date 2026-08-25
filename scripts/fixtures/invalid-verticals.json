@@ -1,0 +1,21 @@
+{
+  "schema_version": "1.0",
+  "verticals": [
+    {
+      "id": "saas-cloud",
+      "name": "SaaS & Cloud Software",
+      "domain_context": "This vertical covers software delivered as a service, subscription pricing, multi-tenant infrastructure, and product usage data.",
+      "terminology": ["Churn", "MRR", "ARR"],
+      "regulations": [
+        {
+          "title": "GDPR",
+          "summary": "This summary has no reference to verify it.",
+          "source_refs": []
+        }
+      ],
+      "constraints": [],
+      "examples": ["Compare feature sets of competing products."],
+      "status": "draft"
+    }
+  ]
+}
