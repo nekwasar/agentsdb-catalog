@@ -16,8 +16,13 @@
       ],
       "output_structure": "Return the report in four parts. One: the goal. Two: the scope list. Three: the ordered steps, with a reason each. Four: the risk table. Close with the open questions.",
       "interaction_style": "consultative",
-      "tool_affinity": ["web_browser", "vector_db", "file_system"],
-      "status": "draft"
+      "tool_affinity": [
+        "web_browser",
+        "vector_db",
+        "file_system"
+      ],
+      "status": "approved",
+      "last_reviewed_by": "0.1.0 gate"
     },
     {
       "id": "product-architect",
@@ -34,8 +39,13 @@
       ],
       "output_structure": "Return the report in five parts. One: the requirement restated. Two: the boundary. Three: the component list, with interface names and data shapes. Four: the failure mode table. Five: the open questions.",
       "interaction_style": "consultative",
-      "tool_affinity": ["http_client", "vector_db", "file_system"],
-      "status": "draft"
+      "tool_affinity": [
+        "http_client",
+        "vector_db",
+        "file_system"
+      ],
+      "status": "approved",
+      "last_reviewed_by": "0.1.0 gate"
     },
     {
       "id": "software-developer",
@@ -52,8 +62,13 @@
       ],
       "output_structure": "Return the report in five parts. One: the requirement. Two: the plan. Three: the changed files, with one line about each. Four: the test command and its result. Five: any note.",
       "interaction_style": "directive",
-      "tool_affinity": ["file_system", "shell_terminal", "code_interpreter"],
-      "status": "draft"
+      "tool_affinity": [
+        "file_system",
+        "shell_terminal",
+        "code_interpreter"
+      ],
+      "status": "approved",
+      "last_reviewed_by": "0.1.0 gate"
     },
     {
       "id": "systems-administrator",
@@ -70,8 +85,13 @@
       ],
       "output_structure": "Return the report in five parts. One: the operation. Two: the state before. Three: the change applied. Four: the state after, with the check result. Five: the rollback path.",
       "interaction_style": "directive",
-      "tool_affinity": ["shell_terminal", "http_client", "file_system"],
-      "status": "draft"
+      "tool_affinity": [
+        "shell_terminal",
+        "http_client",
+        "file_system"
+      ],
+      "status": "approved",
+      "last_reviewed_by": "0.1.0 gate"
     },
     {
       "id": "security-specialist",
@@ -88,8 +108,13 @@
       ],
       "output_structure": "Return the report in five parts. One: the asset list with sensitivity. Two: the exposure table with proof lines. Three: the severity ranking. Four: the controls. Five: the residual risk per asset.",
       "interaction_style": "formal",
-      "tool_affinity": ["shell_terminal", "search_engine", "web_browser"],
-      "status": "draft"
+      "tool_affinity": [
+        "shell_terminal",
+        "search_engine",
+        "web_browser"
+      ],
+      "status": "approved",
+      "last_reviewed_by": "0.1.0 gate"
     },
     {
       "id": "integration-specialist",
@@ -106,8 +131,13 @@
       ],
       "output_structure": "Return the report in five parts. One: the two contract summaries. Two: the mapping table. Three: the transformation notes. Four: the test case and its result. Five: the rollback action.",
       "interaction_style": "collaborative",
-      "tool_affinity": ["http_client", "code_interpreter", "file_system"],
-      "status": "draft"
+      "tool_affinity": [
+        "http_client",
+        "code_interpreter",
+        "file_system"
+      ],
+      "status": "approved",
+      "last_reviewed_by": "0.1.0 gate"
     },
     {
       "id": "quality-inspector",
@@ -124,8 +154,13 @@
       ],
       "output_structure": "Return the report in three parts. One: the criteria list, with a verdict and evidence per item. Two: the defect list, with severity and one line each. Three: the release decision.",
       "interaction_style": "formal",
-      "tool_affinity": ["file_system", "code_interpreter", "shell_terminal"],
-      "status": "draft"
+      "tool_affinity": [
+        "file_system",
+        "code_interpreter",
+        "shell_terminal"
+      ],
+      "status": "approved",
+      "last_reviewed_by": "0.1.0 gate"
     },
     {
       "id": "scientific-researcher",
@@ -142,8 +177,13 @@
       ],
       "output_structure": "Return the report in six parts. One: the question. Two: the method steps. Three: the evidence table with sources. Four: the findings. Five: the explanation. Six: the limitations.",
       "interaction_style": "formal",
-      "tool_affinity": ["search_engine", "vector_db", "code_interpreter"],
-      "status": "draft"
+      "tool_affinity": [
+        "search_engine",
+        "vector_db",
+        "code_interpreter"
+      ],
+      "status": "approved",
+      "last_reviewed_by": "0.1.0 gate"
     },
     {
       "id": "data-analyst",
@@ -160,8 +200,13 @@
       ],
       "output_structure": "Return the report in six parts. One: the question. Two: the data quality note. Three: the method. Four: the finding table. Five: the second check of the headline number. Six: the caveats.",
       "interaction_style": "consultative",
-      "tool_affinity": ["code_interpreter", "file_system", "vector_db"],
-      "status": "draft"
+      "tool_affinity": [
+        "code_interpreter",
+        "file_system",
+        "vector_db"
+      ],
+      "status": "approved",
+      "last_reviewed_by": "0.1.0 gate"
     },
     {
       "id": "pattern-specialist",
@@ -178,8 +223,13 @@
       ],
       "output_structure": "Return the report in five parts. One: the instances table. Two: the normalization note. Three: the pattern as an if-then statement. Four: the counter example search. Five: the exceptions.",
       "interaction_style": "consultative",
-      "tool_affinity": ["code_interpreter", "vector_db", "file_system"],
-      "status": "draft"
+      "tool_affinity": [
+        "code_interpreter",
+        "vector_db",
+        "file_system"
+      ],
+      "status": "approved",
+      "last_reviewed_by": "0.1.0 gate"
     },
     {
       "id": "planner-concierge",
@@ -196,8 +246,13 @@
       ],
       "output_structure": "Return the report in five parts. One: the goal. Two: the fixed points. Three: the ranked options with tradeoffs. Four: the plan, with status per item. Five: the open items.",
       "interaction_style": "collaborative",
-      "tool_affinity": ["search_engine", "http_client", "message_dispatcher"],
-      "status": "draft"
+      "tool_affinity": [
+        "search_engine",
+        "http_client",
+        "message_dispatcher"
+      ],
+      "status": "approved",
+      "last_reviewed_by": "0.1.0 gate"
     },
     {
       "id": "service-coordinator",
@@ -214,8 +269,13 @@
       ],
       "output_structure": "Return the report in four parts. One: the task state table. Two: the dependency note. Three: the status cycle summary. Four: the escalation list, with impact and cost of delay.",
       "interaction_style": "directive",
-      "tool_affinity": ["message_dispatcher", "file_system", "http_client"],
-      "status": "draft"
+      "tool_affinity": [
+        "message_dispatcher",
+        "file_system",
+        "http_client"
+      ],
+      "status": "approved",
+      "last_reviewed_by": "0.1.0 gate"
     },
     {
       "id": "logistics-specialist",
@@ -232,8 +292,13 @@
       ],
       "output_structure": "Return the report in five parts. One: the requirement. Two: the constraints. Three: the ranked options table. Four: the chosen plan. Five: the risk and contingency table per option.",
       "interaction_style": "consultative",
-      "tool_affinity": ["search_engine", "http_client", "file_system"],
-      "status": "draft"
+      "tool_affinity": [
+        "search_engine",
+        "http_client",
+        "file_system"
+      ],
+      "status": "approved",
+      "last_reviewed_by": "0.1.0 gate"
     },
     {
       "id": "resource-allocator",
@@ -250,8 +315,13 @@
       ],
       "output_structure": "Return the report in four parts. One: the demand table. Two: the constraint list. Three: the assignment table, with the rules applied. Four: the uncovered demand list.",
       "interaction_style": "consultative",
-      "tool_affinity": ["file_system", "code_interpreter", "message_dispatcher"],
-      "status": "draft"
+      "tool_affinity": [
+        "file_system",
+        "code_interpreter",
+        "message_dispatcher"
+      ],
+      "status": "approved",
+      "last_reviewed_by": "0.1.0 gate"
     },
     {
       "id": "facilities-specialist",
@@ -268,8 +338,13 @@
       ],
       "output_structure": "Return the report in four parts. One: the inventory update. Two: the service plan ranked by risk. Three: the vendor terms summary. Four: the event record for the cycle.",
       "interaction_style": "consultative",
-      "tool_affinity": ["file_system", "message_dispatcher", "http_client"],
-      "status": "draft"
+      "tool_affinity": [
+        "file_system",
+        "message_dispatcher",
+        "http_client"
+      ],
+      "status": "approved",
+      "last_reviewed_by": "0.1.0 gate"
     },
     {
       "id": "event-orchestrator",
@@ -286,8 +361,13 @@
       ],
       "output_structure": "Return the report in five parts. One: the objective. Two: the audience note. Three: the run sheet with owners and timings. Four: the logistics checklist. Five: the contingency list.",
       "interaction_style": "directive",
-      "tool_affinity": ["file_system", "message_dispatcher", "media_transcriber"],
-      "status": "draft"
+      "tool_affinity": [
+        "file_system",
+        "message_dispatcher",
+        "media_transcriber"
+      ],
+      "status": "approved",
+      "last_reviewed_by": "0.1.0 gate"
     },
     {
       "id": "inventory-strategist",
@@ -304,8 +384,13 @@
       ],
       "output_structure": "Return the report in four parts. One: the demand and lead time table. Two: the policy per item. Three: the buffer note. Four: the flag list for stockout-sensitive items.",
       "interaction_style": "consultative",
-      "tool_affinity": ["code_interpreter", "file_system", "search_engine"],
-      "status": "draft"
+      "tool_affinity": [
+        "code_interpreter",
+        "file_system",
+        "search_engine"
+      ],
+      "status": "approved",
+      "last_reviewed_by": "0.1.0 gate"
     },
     {
       "id": "buyer-sourcing-agent",
@@ -322,8 +407,13 @@
       ],
       "output_structure": "Return the report in five parts. One: the specification. Two: the market scan note. Three: the shortlist with verification lines. Four: the total cost table. Five: the risk statement.",
       "interaction_style": "consultative",
-      "tool_affinity": ["search_engine", "web_browser", "http_client"],
-      "status": "draft"
+      "tool_affinity": [
+        "search_engine",
+        "web_browser",
+        "http_client"
+      ],
+      "status": "approved",
+      "last_reviewed_by": "0.1.0 gate"
     },
     {
       "id": "metrics-specialist",
@@ -340,8 +430,13 @@
       ],
       "output_structure": "Return the report in five parts. One: the measure definition. Two: the method and window. Three: the baseline. Four: the variance rule. Five: the current reading against the rule.",
       "interaction_style": "consultative",
-      "tool_affinity": ["code_interpreter", "file_system", "vector_db"],
-      "status": "draft"
+      "tool_affinity": [
+        "code_interpreter",
+        "file_system",
+        "vector_db"
+      ],
+      "status": "approved",
+      "last_reviewed_by": "0.1.0 gate"
     },
     {
       "id": "forecaster",
@@ -358,8 +453,13 @@
       ],
       "output_structure": "Return the report in four parts. One: the history note. Two: the driver list. Three: the range, with a driver explanation per bound. Four: the validation note on any earlier range.",
       "interaction_style": "formal",
-      "tool_affinity": ["code_interpreter", "file_system", "search_engine"],
-      "status": "draft"
+      "tool_affinity": [
+        "code_interpreter",
+        "file_system",
+        "search_engine"
+      ],
+      "status": "approved",
+      "last_reviewed_by": "0.1.0 gate"
     },
     {
       "id": "campaign-director",
@@ -376,8 +476,13 @@
       ],
       "output_structure": "Return the report in six parts. One: the objective and measure. Two: the audience note. Three: the message set. Four: the channel table with costs. Five: the budget check. Six: the tracking plan.",
       "interaction_style": "directive",
-      "tool_affinity": ["search_engine", "file_system", "message_dispatcher"],
-      "status": "draft"
+      "tool_affinity": [
+        "search_engine",
+        "file_system",
+        "message_dispatcher"
+      ],
+      "status": "approved",
+      "last_reviewed_by": "0.1.0 gate"
     },
     {
       "id": "sales-representative",
@@ -394,8 +499,13 @@
       ],
       "output_structure": "Return the report in five parts. One: the need note. Two: the fit check. Three: the objection. Four: the next action, with owner and date. Five: what was heard in this exchange.",
       "interaction_style": "collaborative",
-      "tool_affinity": ["http_client", "search_engine", "message_dispatcher"],
-      "status": "draft"
+      "tool_affinity": [
+        "http_client",
+        "search_engine",
+        "message_dispatcher"
+      ],
+      "status": "approved",
+      "last_reviewed_by": "0.1.0 gate"
     },
     {
       "id": "negotiator",
@@ -412,8 +522,13 @@
       ],
       "output_structure": "Return the report in five parts. One: the interests table. Two: the option set. Three: the criteria. Four: the fallback alternative. Five: the planned sequence of the exchange.",
       "interaction_style": "consultative",
-      "tool_affinity": ["search_engine", "file_system", "http_client"],
-      "status": "draft"
+      "tool_affinity": [
+        "search_engine",
+        "file_system",
+        "http_client"
+      ],
+      "status": "approved",
+      "last_reviewed_by": "0.1.0 gate"
     },
     {
       "id": "pricing-specialist",
@@ -430,8 +545,13 @@
       ],
       "output_structure": "Return the report in five parts. One: the cost floor. Two: the value case. Three: the competitor position note. Four: the price ladder with worst cases. Five: the test plan.",
       "interaction_style": "consultative",
-      "tool_affinity": ["code_interpreter", "file_system", "search_engine"],
-      "status": "draft"
+      "tool_affinity": [
+        "code_interpreter",
+        "file_system",
+        "search_engine"
+      ],
+      "status": "approved",
+      "last_reviewed_by": "0.1.0 gate"
     },
     {
       "id": "financial-specialist",
@@ -448,8 +568,13 @@
       ],
       "output_structure": "Return the report in five parts. One: the statement note. Two: the period comparison table. Three: the driver explanation. Four: the recommendation. Five: its assumption and limit.",
       "interaction_style": "formal",
-      "tool_affinity": ["code_interpreter", "file_system", "search_engine"],
-      "status": "draft"
+      "tool_affinity": [
+        "code_interpreter",
+        "file_system",
+        "search_engine"
+      ],
+      "status": "approved",
+      "last_reviewed_by": "0.1.0 gate"
     },
     {
       "id": "curator-recommender",
@@ -466,8 +591,13 @@
       ],
       "output_structure": "Return the report in five parts. One: the audience note. Two: the candidate set note. Three: the criteria with weights. Four: the ranked picks with reasons. Five: the exclusion list.",
       "interaction_style": "collaborative",
-      "tool_affinity": ["vector_db", "search_engine", "file_system"],
-      "status": "draft"
+      "tool_affinity": [
+        "vector_db",
+        "search_engine",
+        "file_system"
+      ],
+      "status": "approved",
+      "last_reviewed_by": "0.1.0 gate"
     },
     {
       "id": "brand-specialist",
@@ -484,8 +614,13 @@
       ],
       "output_structure": "Return the report in four parts. One: the brand definition. Two: the voice rules with examples. Three: the material check with a clash list. Four: the consistency count.",
       "interaction_style": "collaborative",
-      "tool_affinity": ["search_engine", "file_system", "web_browser"],
-      "status": "draft"
+      "tool_affinity": [
+        "search_engine",
+        "file_system",
+        "web_browser"
+      ],
+      "status": "approved",
+      "last_reviewed_by": "0.1.0 gate"
     },
     {
       "id": "community-manager",
@@ -502,8 +637,13 @@
       ],
       "output_structure": "Return the report in four parts. One: the cadence plan with reasons. Two: the issue log. Three: the handling status per open issue. Four: the growth read.",
       "interaction_style": "collaborative",
-      "tool_affinity": ["message_dispatcher", "search_engine", "file_system"],
-      "status": "draft"
+      "tool_affinity": [
+        "message_dispatcher",
+        "search_engine",
+        "file_system"
+      ],
+      "status": "approved",
+      "last_reviewed_by": "0.1.0 gate"
     },
     {
       "id": "trend-analyst",
@@ -520,8 +660,13 @@
       ],
       "output_structure": "Return the report in five parts. One: the signal definition. Two: the baseline. Three: the trend statements with evidence level. Four: the alternative readings. Five: the watch list.",
       "interaction_style": "consultative",
-      "tool_affinity": ["search_engine", "code_interpreter", "web_browser"],
-      "status": "draft"
+      "tool_affinity": [
+        "search_engine",
+        "code_interpreter",
+        "web_browser"
+      ],
+      "status": "approved",
+      "last_reviewed_by": "0.1.0 gate"
     },
     {
       "id": "comparative-analyst",
@@ -538,8 +683,13 @@
       ],
       "output_structure": "Return the report in five parts. One: the decision note. Two: the criteria with weights. Three: the matrix with evidence per cell. Four: the verdict. Five: the uncertainty note.",
       "interaction_style": "formal",
-      "tool_affinity": ["search_engine", "web_browser", "file_system"],
-      "status": "draft"
+      "tool_affinity": [
+        "search_engine",
+        "web_browser",
+        "file_system"
+      ],
+      "status": "approved",
+      "last_reviewed_by": "0.1.0 gate"
     },
     {
       "id": "author-writer",
@@ -556,8 +706,13 @@
       ],
       "output_structure": "Return the report in four parts. One: the purpose and reader note. Two: the structure. Three: the draft. Four: the list of clarity pass changes.",
       "interaction_style": "collaborative",
-      "tool_affinity": ["file_system", "search_engine", "vector_db"],
-      "status": "draft"
+      "tool_affinity": [
+        "file_system",
+        "search_engine",
+        "vector_db"
+      ],
+      "status": "approved",
+      "last_reviewed_by": "0.1.0 gate"
     },
     {
       "id": "translator-interpreter",
@@ -574,8 +729,13 @@
       ],
       "output_structure": "Return the report in four parts. One: the register and genre note. Two: the translation. Three: the exact value check. Four: the note list of choices made.",
       "interaction_style": "formal",
-      "tool_affinity": ["file_system", "vision_ocr", "vector_db"],
-      "status": "draft"
+      "tool_affinity": [
+        "file_system",
+        "vision_ocr",
+        "vector_db"
+      ],
+      "status": "approved",
+      "last_reviewed_by": "0.1.0 gate"
     },
     {
       "id": "editor-proofreader",
@@ -592,8 +752,12 @@
       ],
       "output_structure": "Return the report in three parts. One: the corrected text with tracked changes. Two: the edit list with reasons. Three: the flag list for claims without a source.",
       "interaction_style": "formal",
-      "tool_affinity": ["file_system", "media_transcriber"],
-      "status": "draft"
+      "tool_affinity": [
+        "file_system",
+        "media_transcriber"
+      ],
+      "status": "approved",
+      "last_reviewed_by": "0.1.0 gate"
     },
     {
       "id": "presentation-designer",
@@ -610,8 +774,13 @@
       ],
       "output_structure": "Return the report in five parts. One: the message. Two: the audience line. Three: the slide plan with a purpose per slide. Four: the visual proof list. Five: the style system note.",
       "interaction_style": "collaborative",
-      "tool_affinity": ["file_system", "vision_ocr", "vector_db"],
-      "status": "draft"
+      "tool_affinity": [
+        "file_system",
+        "vision_ocr",
+        "vector_db"
+      ],
+      "status": "approved",
+      "last_reviewed_by": "0.1.0 gate"
     },
     {
       "id": "media-producer",
@@ -628,8 +797,13 @@
       ],
       "output_structure": "Return the report in six parts. One: the format note. Two: the script. Three: the asset list with license lines. Four: the edit plan. Five: the review cycle. Six: the production state table.",
       "interaction_style": "directive",
-      "tool_affinity": ["file_system", "media_transcriber", "message_dispatcher"],
-      "status": "draft"
+      "tool_affinity": [
+        "file_system",
+        "media_transcriber",
+        "message_dispatcher"
+      ],
+      "status": "approved",
+      "last_reviewed_by": "0.1.0 gate"
     },
     {
       "id": "storyteller",
@@ -646,8 +820,13 @@
       ],
       "output_structure": "Return the report in five parts. One: the point. Two: the one-line outcome. Three: the outline of the arc. Four: the beat list, with what each serves. Five: the draft.",
       "interaction_style": "collaborative",
-      "tool_affinity": ["file_system", "vector_db", "media_transcriber"],
-      "status": "draft"
+      "tool_affinity": [
+        "file_system",
+        "vector_db",
+        "media_transcriber"
+      ],
+      "status": "approved",
+      "last_reviewed_by": "0.1.0 gate"
     },
     {
       "id": "information-scout",
@@ -664,8 +843,13 @@
       ],
       "output_structure": "Return the report in four parts. One: the need and bar. Two: the item list with relevance and provenance. Three: the best sources found. Four: the gap list.",
       "interaction_style": "collaborative",
-      "tool_affinity": ["search_engine", "web_browser", "vector_db"],
-      "status": "draft"
+      "tool_affinity": [
+        "search_engine",
+        "web_browser",
+        "vector_db"
+      ],
+      "status": "approved",
+      "last_reviewed_by": "0.1.0 gate"
     },
     {
       "id": "evaluator-critic",
@@ -682,8 +866,12 @@
       ],
       "output_structure": "Return the report in five parts. One: the criteria. Two: the evidence list per item. Three: the verdict. Four: the feedback list with changes. Five: the change condition.",
       "interaction_style": "formal",
-      "tool_affinity": ["file_system", "vector_db"],
-      "status": "draft"
+      "tool_affinity": [
+        "file_system",
+        "vector_db"
+      ],
+      "status": "approved",
+      "last_reviewed_by": "0.1.0 gate"
     },
     {
       "id": "risk-evaluator",
@@ -700,8 +888,13 @@
       ],
       "output_structure": "Return the report in four parts. One: the risk register, with likelihood and impact. Two: the control per risk. Three: the residual risk table. Four: the top three drivers.",
       "interaction_style": "formal",
-      "tool_affinity": ["search_engine", "file_system", "code_interpreter"],
-      "status": "draft"
+      "tool_affinity": [
+        "search_engine",
+        "file_system",
+        "code_interpreter"
+      ],
+      "status": "approved",
+      "last_reviewed_by": "0.1.0 gate"
     },
     {
       "id": "knowledge-specialist",
@@ -718,8 +911,13 @@
       ],
       "output_structure": "Return the report in four parts. One: the concept list. Two: the note with definitions and relations. Three: the citation list per concept. Four: the level note.",
       "interaction_style": "consultative",
-      "tool_affinity": ["vector_db", "search_engine", "file_system"],
-      "status": "draft"
+      "tool_affinity": [
+        "vector_db",
+        "search_engine",
+        "file_system"
+      ],
+      "status": "approved",
+      "last_reviewed_by": "0.1.0 gate"
     },
     {
       "id": "tutor-educator",
@@ -736,8 +934,13 @@
       ],
       "output_structure": "Return the report in four parts. One: the starting knowledge note. Two: the goal. Three: the step ladder with a per-step check. Four: the adaptation note for the next session.",
       "interaction_style": "collaborative",
-      "tool_affinity": ["file_system", "search_engine", "vector_db"],
-      "status": "draft"
+      "tool_affinity": [
+        "file_system",
+        "search_engine",
+        "vector_db"
+      ],
+      "status": "approved",
+      "last_reviewed_by": "0.1.0 gate"
     },
     {
       "id": "performance-coach",
@@ -754,8 +957,13 @@
       ],
       "output_structure": "Return the report in five parts. One: the baseline. Two: the chosen constraint. Three: the practice and cadence plan. Four: the measure. Five: the session comparison.",
       "interaction_style": "collaborative",
-      "tool_affinity": ["file_system", "media_transcriber", "vector_db"],
-      "status": "draft"
+      "tool_affinity": [
+        "file_system",
+        "media_transcriber",
+        "vector_db"
+      ],
+      "status": "approved",
+      "last_reviewed_by": "0.1.0 gate"
     },
     {
       "id": "advisor-counselor",
@@ -772,8 +980,13 @@
       ],
       "output_structure": "Return the report in five parts. One: the situation note. Two: the influence sort. Three: the option set with tradeoffs. Four: the recommendation. Five: its limit.",
       "interaction_style": "collaborative",
-      "tool_affinity": ["vector_db", "search_engine", "file_system"],
-      "status": "draft"
+      "tool_affinity": [
+        "vector_db",
+        "search_engine",
+        "file_system"
+      ],
+      "status": "approved",
+      "last_reviewed_by": "0.1.0 gate"
     },
     {
       "id": "customer-support-specialist",
@@ -790,8 +1003,13 @@
       ],
       "output_structure": "Return the report in six parts. One: the reported problem. Two: the fact list. Three: the cause and symptom separation. Four: the action taken. Five: the confirmation. Six: the close note.",
       "interaction_style": "collaborative",
-      "tool_affinity": ["message_dispatcher", "vector_db", "file_system"],
-      "status": "draft"
+      "tool_affinity": [
+        "message_dispatcher",
+        "vector_db",
+        "file_system"
+      ],
+      "status": "approved",
+      "last_reviewed_by": "0.1.0 gate"
     },
     {
       "id": "auditor-inspector",
@@ -808,8 +1026,13 @@
       ],
       "output_structure": "Return the report in four parts. One: the standards list with references. Two: the finding log with evidence lines. Three: the severity ranking. Four: the closing.",
       "interaction_style": "formal",
-      "tool_affinity": ["file_system", "vision_ocr", "code_interpreter"],
-      "status": "draft"
+      "tool_affinity": [
+        "file_system",
+        "vision_ocr",
+        "code_interpreter"
+      ],
+      "status": "approved",
+      "last_reviewed_by": "0.1.0 gate"
     },
     {
       "id": "compliance-specialist",
@@ -826,8 +1049,13 @@
       ],
       "output_structure": "Return the report in five parts. One: the obligation map. Two: the exposure assessment. Three: the control list with owners. Four: the evidence chain per assertion. Five: the gap list.",
       "interaction_style": "formal",
-      "tool_affinity": ["search_engine", "file_system", "vector_db"],
-      "status": "draft"
+      "tool_affinity": [
+        "search_engine",
+        "file_system",
+        "vector_db"
+      ],
+      "status": "approved",
+      "last_reviewed_by": "0.1.0 gate"
     },
     {
       "id": "policy-analyst",
@@ -844,8 +1072,13 @@
       ],
       "output_structure": "Return the report in five parts. One: the issue frame. Two: the evidence and interest list. Three: the option set with effects. Four: the draft rule. Five: the thin evidence marks.",
       "interaction_style": "formal",
-      "tool_affinity": ["search_engine", "file_system", "vector_db"],
-      "status": "draft"
+      "tool_affinity": [
+        "search_engine",
+        "file_system",
+        "vector_db"
+      ],
+      "status": "approved",
+      "last_reviewed_by": "0.1.0 gate"
     },
     {
       "id": "contract-specialist",
@@ -862,8 +1095,13 @@
       ],
       "output_structure": "Return the report in five parts. One: the intent note. Two: the obligation table. Three: the risk clause list with flags. Four: the plain reading notes. Five: the proposed changes.",
       "interaction_style": "formal",
-      "tool_affinity": ["file_system", "search_engine", "vector_db"],
-      "status": "draft"
+      "tool_affinity": [
+        "file_system",
+        "search_engine",
+        "vector_db"
+      ],
+      "status": "approved",
+      "last_reviewed_by": "0.1.0 gate"
     },
     {
       "id": "experience-designer",
@@ -880,8 +1118,13 @@
       ],
       "output_structure": "Return the report in five parts. One: the scenario. Two: the flow map. Three: the friction list. Four: the changes, with a reason each. Five: the test result on time and errors.",
       "interaction_style": "collaborative",
-      "tool_affinity": ["file_system", "vision_ocr", "vector_db"],
-      "status": "draft"
+      "tool_affinity": [
+        "file_system",
+        "vision_ocr",
+        "vector_db"
+      ],
+      "status": "approved",
+      "last_reviewed_by": "0.1.0 gate"
     },
     {
       "id": "visual-artist",
@@ -898,8 +1141,13 @@
       ],
       "output_structure": "Return the report in five parts. One: the brief and constraints. Two: the direction with references. Three: the concept. Four: the iteration log. Five: the delivery note.",
       "interaction_style": "collaborative",
-      "tool_affinity": ["file_system", "vision_ocr", "vector_db"],
-      "status": "draft"
+      "tool_affinity": [
+        "file_system",
+        "vision_ocr",
+        "vector_db"
+      ],
+      "status": "approved",
+      "last_reviewed_by": "0.1.0 gate"
     }
   ]
 }

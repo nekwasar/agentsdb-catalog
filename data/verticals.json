@@ -67,14 +67,15 @@
         "Draft a notice for an upcoming pricing change.",
         "Summarize a vendor security answer for a review call."
       ],
-      "status": "draft",
+      "status": "approved",
       "source_refs": [
         {
           "url": "https://eur-lex.europa.eu/eli/reg/2016/679",
           "publisher": "Publications Office of the European Union",
           "retrieved_on": "2026-08-25"
         }
-      ]
+      ],
+      "last_reviewed_by": "0.1.0 gate"
     },
     {
       "id": "web3-crypto",
@@ -126,14 +127,15 @@
         "Summarize a project audit report for a community update.",
         "Describe the risk profile of a cross-chain bridge."
       ],
-      "status": "draft",
+      "status": "approved",
       "source_refs": [
         {
           "url": "https://finance.ec.europa.eu/digital-finance/crypto-assets_en",
           "publisher": "European Commission",
           "retrieved_on": "2026-08-25"
         }
-      ]
+      ],
+      "last_reviewed_by": "0.1.0 gate"
     },
     {
       "id": "ecommerce",
@@ -189,14 +191,15 @@
         "Summarize the return policy difference between two channels.",
         "Report the price gap between your offer and the leading listing."
       ],
-      "status": "draft",
+      "status": "approved",
       "source_refs": [
         {
           "url": "https://oag.ca.gov/privacy/ccpa",
           "publisher": "State of California, Department of Justice",
           "retrieved_on": "2026-08-25"
         }
-      ]
+      ],
+      "last_reviewed_by": "0.1.0 gate"
     },
     {
       "id": "healthcare",
@@ -259,14 +262,15 @@
         "Compare two research articles on the same question.",
         "Summarize the regulatory status of a stated product."
       ],
-      "status": "draft",
+      "status": "approved",
       "source_refs": [
         {
           "url": "https://www.hhs.gov/hipaa/index.html",
           "publisher": "U.S. Department of Health and Human Services",
           "retrieved_on": "2026-08-25"
         }
-      ]
+      ],
+      "last_reviewed_by": "0.1.0 gate"
     },
     {
       "id": "real-estate",
@@ -312,14 +316,15 @@
         "Write a property description for a landlord profile.",
         "Outline the risk set of a renovation budget."
       ],
-      "status": "draft",
+      "status": "approved",
       "source_refs": [
         {
           "url": "https://www.hud.gov/fairhousing/",
           "publisher": "U.S. Department of Housing and Urban Development",
           "retrieved_on": "2026-08-25"
         }
-      ]
+      ],
+      "last_reviewed_by": "0.1.0 gate"
     },
     {
       "id": "fintech",
@@ -366,14 +371,15 @@
         "Draft a note about one account statement line.",
         "Describe the interest-rate exposure of a balance sheet."
       ],
-      "status": "draft",
+      "status": "approved",
       "source_refs": [
         {
           "url": "https://eur-lex.europa.eu/eli/reg/2016/679",
           "publisher": "Publications Office of the European Union",
           "retrieved_on": "2026-08-25"
         }
-      ]
+      ],
+      "last_reviewed_by": "0.1.0 gate"
     },
     {
       "id": "legal-gov",
@@ -430,14 +436,15 @@
         "Summarize the outcome of a filed court case.",
         "Compare the terms of two service agreements."
       ],
-      "status": "draft",
+      "status": "approved",
       "source_refs": [
         {
           "url": "https://www.ftc.gov/reports/report-congress-electronic-signatures-global-national-commerce-act-consumer-consent-provision",
           "publisher": "Federal Trade Commission",
           "retrieved_on": "2026-08-25"
         }
-      ]
+      ],
+      "last_reviewed_by": "0.1.0 gate"
     },
     {
       "id": "edtech",
@@ -495,14 +502,15 @@
         "Explain a grading rubric to a student.",
         "Compare two courseware products on coverage."
       ],
-      "status": "draft",
+      "status": "approved",
       "source_refs": [
         {
           "url": "https://studentprivacy.ed.gov/ferpa",
           "publisher": "U.S. Department of Education, Student Privacy Policy Office",
           "retrieved_on": "2026-08-25"
         }
-      ]
+      ],
+      "last_reviewed_by": "0.1.0 gate"
     },
     {
       "id": "gaming",
@@ -560,14 +568,15 @@
         "Summarize a patch notes release.",
         "Draft an update note for an in-game store item."
       ],
-      "status": "draft",
+      "status": "approved",
       "source_refs": [
         {
           "url": "https://pegi.info/page/pegi-age-ratings",
           "publisher": "Pan European Game Information",
           "retrieved_on": "2026-08-25"
         }
-      ]
+      ],
+      "last_reviewed_by": "0.1.0 gate"
     },
     {
       "id": "media",
@@ -624,14 +633,15 @@
         "Check a draft for unverified claims and note them.",
         "Write a publishing summary for one rights report."
       ],
-      "status": "draft",
+      "status": "approved",
       "source_refs": [
         {
           "url": "https://www.copyright.gov/dmca/",
           "publisher": "U.S. Copyright Office",
           "retrieved_on": "2026-08-25"
         }
-      ]
+      ],
+      "last_reviewed_by": "0.1.0 gate"
     },
     {
       "id": "supply-chain",
@@ -689,14 +699,15 @@
         "Build a landed cost table for one product.",
         "Compare two carriers on stated service terms."
       ],
-      "status": "draft",
+      "status": "approved",
       "source_refs": [
         {
           "url": "https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/",
           "publisher": "International Chamber of Commerce",
           "retrieved_on": "2026-08-25"
         }
-      ]
+      ],
+      "last_reviewed_by": "0.1.0 gate"
     },
     {
       "id": "cybersecurity",
@@ -744,14 +755,15 @@
         "Summarize a patch notice for a fleet team.",
         "Rank the risk set of a network segment."
       ],
-      "status": "draft",
+      "status": "approved",
       "source_refs": [
         {
           "url": "https://eur-lex.europa.eu/eli/dir/2022/2555",
           "publisher": "Publications Office of the European Union",
           "retrieved_on": "2026-08-25"
         }
-      ]
+      ],
+      "last_reviewed_by": "0.1.0 gate"
     },
     {
       "id": "clean-energy",
@@ -809,14 +821,15 @@
         "Draft a note on a solar yield estimate.",
         "Compare two energy audit recommendations."
       ],
-      "status": "draft",
+      "status": "approved",
       "source_refs": [
         {
           "url": "https://climate.ec.europa.eu/eu-action/carbon-markets/eu-emissions-trading-system-eu-ets_en",
           "publisher": "European Commission",
           "retrieved_on": "2026-08-25"
         }
-      ]
+      ],
+      "last_reviewed_by": "0.1.0 gate"
     },
     {
       "id": "automotive",
@@ -863,14 +876,15 @@
         "Summarize a recall advisory for a fleet team.",
         "Compare two mobility offers on cost per trip."
       ],
-      "status": "draft",
+      "status": "approved",
       "source_refs": [
         {
           "url": "https://unece.org/transport/documents/2021/03/standards/un-regulation-no-155-cyber-security-and-cyber-security",
           "publisher": "United Nations Economic Commission for Europe",
           "retrieved_on": "2026-08-25"
         }
-      ]
+      ],
+      "last_reviewed_by": "0.1.0 gate"
     },
     {
       "id": "travel",
@@ -916,14 +930,15 @@
         "Draft an itinerary note for a small group.",
         "Compare two destinations from a stated traveler profile."
       ],
-      "status": "draft",
+      "status": "approved",
       "source_refs": [
         {
           "url": "https://eur-lex.europa.eu/eli/dir/2015/2302/oj/eng",
           "publisher": "Publications Office of the European Union",
           "retrieved_on": "2026-08-25"
         }
-      ]
+      ],
+      "last_reviewed_by": "0.1.0 gate"
     },
     {
       "id": "food-bev",
@@ -970,14 +985,15 @@
         "Summarize a crop availability for the season.",
         "Explain the drivers of a dish margin change."
       ],
-      "status": "draft",
+      "status": "approved",
       "source_refs": [
         {
           "url": "https://www.fda.gov/food/guidance-regulation-food-and-dietary-supplements/hazard-analysis-critical-control-point-haccp",
           "publisher": "U.S. Food and Drug Administration",
           "retrieved_on": "2026-08-25"
         }
-      ]
+      ],
+      "last_reviewed_by": "0.1.0 gate"
     },
     {
       "id": "hr",
@@ -1035,14 +1051,15 @@
         "Draft a job posting from duties and pay bands.",
         "Compare the scope of two leave policies."
       ],
-      "status": "draft",
+      "status": "approved",
       "source_refs": [
         {
           "url": "https://www.eeoc.gov/",
           "publisher": "U.S. Equal Employment Opportunity Commission",
           "retrieved_on": "2026-08-25"
         }
-      ]
+      ],
+      "last_reviewed_by": "0.1.0 gate"
     },
     {
       "id": "govtech",
@@ -1099,14 +1116,15 @@
         "Explain one part of a public procurement set.",
         "Compare the coverage of two public datasets."
       ],
-      "status": "draft",
+      "status": "approved",
       "source_refs": [
         {
           "url": "https://www.foia.gov/",
           "publisher": "U.S. National Archives and Records Administration",
           "retrieved_on": "2026-08-25"
         }
-      ]
+      ],
+      "last_reviewed_by": "0.1.0 gate"
     },
     {
       "id": "fitness",
@@ -1114,7 +1132,7 @@
       "domain_context": "Wellness data includes body, activity, and health signals. Devices and programs capture it by consent. Coaching is measured by performance and recovery state. A training program is periodized and adjusted. Claims about health effects must follow evidence. A performance figure is a data point with a context.",
       "terminology": [
         "periodization",
-        "baseline", 
+        "baseline",
         "training load",
         "recovery time",
         "heart rate zone",
@@ -1153,14 +1171,15 @@
         "Draft a session note for a coach.",
         "Summarize the progression of one baseline period."
       ],
-      "status": "draft",
+      "status": "approved",
       "source_refs": [
         {
           "url": "https://www.hhs.gov/hipaa/index.html",
           "publisher": "U.S. Department of Health and Human Services",
           "retrieved_on": "2026-08-25"
         }
-      ]
+      ],
+      "last_reviewed_by": "0.1.0 gate"
     },
     {
       "id": "hardware",
@@ -1218,14 +1237,15 @@
         "Draft a firmware change note for a fleet update.",
         "Compare the telemetry of two field units."
       ],
-      "status": "draft",
+      "status": "approved",
       "source_refs": [
         {
           "url": "https://www.fcc.gov/general/equipment-authorization-procedures",
           "publisher": "Federal Communications Commission",
           "retrieved_on": "2026-08-25"
         }
-      ]
+      ],
+      "last_reviewed_by": "0.1.0 gate"
     }
   ]
 }

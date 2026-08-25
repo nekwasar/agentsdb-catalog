@@ -49,10 +49,10 @@ Each standard is documented, normative, and enforced at review time.
 
 | Item | Value |
 | --- | --- |
-| Current milestone | M8 — field reference (`docs/catalog-details.md`) |
+| Current milestone | M9 — release |
 | Current version | 0.1.0 |
-| Repository status | `draft` — pending review approval |
-| Next milestone | M9 — release |
+| Repository status | `approved` — 91 catalog entries signed off under `0.1.0 gate` |
+| Next milestone | Platform repository (separate scope) |
 
 Milestone order:
 

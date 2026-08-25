@@ -21,10 +21,19 @@
         "description": "Opens a page in a headless browser, waits for the target, and returns the extracted content.",
         "input": {
           "type": "object",
-          "required": ["action", "url"],
+          "required": [
+            "action",
+            "url"
+          ],
           "properties": {
             "action": {
-              "enum": ["open", "extract", "click", "fill_submit", "wait_for"]
+              "enum": [
+                "open",
+                "extract",
+                "click",
+                "fill_submit",
+                "wait_for"
+              ]
             },
             "url": {
               "type": "string"
@@ -65,10 +74,10 @@
         "Cap the work at 60 seconds per page. Return a timeout error.",
         "Do not submit a payment or change account data without an explicit user instruction.",
         "Do not bypass an access control of the target site. Report the block.",
-        "Do not keep cookies or page data beyond the current request." 
+        "Do not keep cookies or page data beyond the current request."
       ],
       "runtime": "browser",
-      "status": "draft",
+      "status": "approved",
       "source_refs": [
         {
           "url": "https://modelcontextprotocol.io/specification/2026-07-28",
@@ -76,7 +85,8 @@
           "retrieved_on": "2026-08-25",
           "note": "Source for the tool definition shape used in the registry."
         }
-      ]
+      ],
+      "last_reviewed_by": "0.1.0 gate"
     },
     {
       "id": "search_engine",
@@ -96,7 +106,9 @@
         "description": "Runs a query across search providers and returns ranked results with source URLs.",
         "input": {
           "type": "object",
-          "required": ["query"],
+          "required": [
+            "query"
+          ],
           "properties": {
             "query": {
               "type": "string"
@@ -108,7 +120,13 @@
               }
             },
             "recency": {
-              "enum": ["hour", "day", "week", "month", "year"]
+              "enum": [
+                "hour",
+                "day",
+                "week",
+                "month",
+                "year"
+              ]
             },
             "region": {
               "type": "string"
@@ -140,10 +158,10 @@
         "Return results only from the providers in the configuration.",
         "Limit one query to 30 results.",
         "Use the region and recency of the request. Do not override them.",
-        "Report a provider outage as an error with the provider name." 
+        "Report a provider outage as an error with the provider name."
       ],
       "runtime": "api",
-      "status": "draft",
+      "status": "approved",
       "source_refs": [
         {
           "url": "https://modelcontextprotocol.io/specification/2026-07-28",
@@ -151,7 +169,8 @@
           "retrieved_on": "2026-08-25",
           "note": "Source for the tool definition shape used in the registry."
         }
-      ]
+      ],
+      "last_reviewed_by": "0.1.0 gate"
     },
     {
       "id": "code_interpreter",
@@ -171,10 +190,17 @@
         "description": "Runs code in an isolated container and returns output, errors, and a run report.",
         "input": {
           "type": "object",
-          "required": ["language", "code"],
+          "required": [
+            "language",
+            "code"
+          ],
           "properties": {
             "language": {
-              "enum": ["python", "javascript", "bash"]
+              "enum": [
+                "python",
+                "javascript",
+                "bash"
+              ]
             },
             "code": {
               "type": "string"
@@ -221,7 +247,7 @@
         "Wipe the container at the end of each run."
       ],
       "runtime": "sandbox",
-      "status": "draft",
+      "status": "approved",
       "source_refs": [
         {
           "url": "https://modelcontextprotocol.io/specification/2026-07-28",
@@ -229,7 +255,8 @@
           "retrieved_on": "2026-08-25",
           "note": "Source for the tool definition shape used in the registry."
         }
-      ]
+      ],
+      "last_reviewed_by": "0.1.0 gate"
     },
     {
       "id": "http_client",
@@ -249,10 +276,20 @@
         "description": "Sends one HTTP request to a remote endpoint and returns status and body.",
         "input": {
           "type": "object",
-          "required": ["method", "url"],
+          "required": [
+            "method",
+            "url"
+          ],
           "properties": {
             "method": {
-              "enum": ["GET", "POST", "PUT", "PATCH", "DELETE", "HEAD"]
+              "enum": [
+                "GET",
+                "POST",
+                "PUT",
+                "PATCH",
+                "DELETE",
+                "HEAD"
+              ]
             },
             "url": {
               "type": "string"
@@ -265,7 +302,11 @@
             },
             "body": {},
             "auth": {
-              "enum": ["none", "bearer", "oauth2"]
+              "enum": [
+                "none",
+                "bearer",
+                "oauth2"
+              ]
             },
             "timeout_seconds": {
               "type": "integer"
@@ -300,7 +341,7 @@
         "Cache one OpenAPI document per session for endpoint discovery."
       ],
       "runtime": "api",
-      "status": "draft",
+      "status": "approved",
       "source_refs": [
         {
           "url": "https://modelcontextprotocol.io/specification/2026-07-28",
@@ -308,7 +349,8 @@
           "retrieved_on": "2026-08-25",
           "note": "Source for the tool definition shape used in the registry."
         }
-      ]
+      ],
+      "last_reviewed_by": "0.1.0 gate"
     },
     {
       "id": "file_system",
@@ -328,10 +370,20 @@
         "description": "Reads, converts, and writes documents within the paths of the session.",
         "input": {
           "type": "object",
-          "required": ["action", "path"],
+          "required": [
+            "action",
+            "path"
+          ],
           "properties": {
             "action": {
-              "enum": ["read", "write", "list", "archive", "unpack", "convert"]
+              "enum": [
+                "read",
+                "write",
+                "list",
+                "archive",
+                "unpack",
+                "convert"
+              ]
             },
             "path": {
               "type": "string"
@@ -368,10 +420,10 @@
       "constraints": [
         "Access is limited to the paths granted to the session.",
         "Write only with an explicit instruction or a saved template.",
-        "Keep the source document intact. Never overwrite it." 
+        "Keep the source document intact. Never overwrite it."
       ],
       "runtime": "local",
-      "status": "draft",
+      "status": "approved",
       "source_refs": [
         {
           "url": "https://modelcontextprotocol.io/specification/2026-07-28",
@@ -379,7 +431,8 @@
           "retrieved_on": "2026-08-25",
           "note": "Source for the tool definition shape used in the registry."
         }
-      ]
+      ],
+      "last_reviewed_by": "0.1.0 gate"
     },
     {
       "id": "vector_db",
@@ -391,7 +444,7 @@
         "Search by cosine distance between query and chunk",
         "Combine keyword filters with similarity order in one query",
         "Delete or replace the chunks of one source document",
-        "Order matches from several collections into one context" 
+        "Order matches from several collections into one context"
       ],
       "prompt_fragment": "This tool is the memory of the session. Use it when the answer depends on a body of material. The material may be past reports, a policy manual, meeting notes, or a catalog. Store only what the task names, at the size of one paragraph per chunk. For an answer, give the source of each chunk and its score. When no good match exists, say so plainly. Never state a fact because a chunk scored high. Mark a collection as internal when its content is not for output. Keep the embeddings model stable for the session.",
       "mcp_schema": {
@@ -399,10 +452,19 @@
         "description": "Stores text chunks and returns the most similar content for a query.",
         "input": {
           "type": "object",
-          "required": ["action", "collection", "query"],
+          "required": [
+            "action",
+            "collection",
+            "query"
+          ],
           "properties": {
             "action": {
-              "enum": ["store", "search", "delete", "list"]
+              "enum": [
+                "store",
+                "search",
+                "delete",
+                "list"
+              ]
             },
             "collection": {
               "type": "string"
@@ -446,7 +508,7 @@
         "Do not store credentials or personal data in a collection."
       ],
       "runtime": "local",
-      "status": "draft",
+      "status": "approved",
       "source_refs": [
         {
           "url": "https://modelcontextprotocol.io/specification/2026-07-28",
@@ -454,7 +516,8 @@
           "retrieved_on": "2026-08-25",
           "note": "Source for the tool definition shape used in the registry."
         }
-      ]
+      ],
+      "last_reviewed_by": "0.1.0 gate"
     },
     {
       "id": "vision_ocr",
@@ -474,10 +537,17 @@
         "description": "Reads text, tables, and layout from image files and page scans.",
         "input": {
           "type": "object",
-          "required": ["action", "media"],
+          "required": [
+            "action",
+            "media"
+          ],
           "properties": {
             "action": {
-              "enum": ["extract", "layout", "metadata"]
+              "enum": [
+                "extract",
+                "layout",
+                "metadata"
+              ]
             },
             "media": {
               "type": "string"
@@ -517,7 +587,7 @@
         "Mark every reading below 0.7 confidence for a human check."
       ],
       "runtime": "api",
-      "status": "draft",
+      "status": "approved",
       "source_refs": [
         {
           "url": "https://modelcontextprotocol.io/specification/2026-07-28",
@@ -525,7 +595,8 @@
           "retrieved_on": "2026-08-25",
           "note": "Source for the tool definition shape used in the registry."
         }
-      ]
+      ],
+      "last_reviewed_by": "0.1.0 gate"
     },
     {
       "id": "shell_terminal",
@@ -545,7 +616,9 @@
         "description": "Executes a restricted command on an approved host with a full run report.",
         "input": {
           "type": "object",
-          "required": ["command"],
+          "required": [
+            "command"
+          ],
           "properties": {
             "command": {
               "type": "string"
@@ -595,7 +668,7 @@
         "Use the host granted to the session. No others."
       ],
       "runtime": "shell",
-      "status": "draft",
+      "status": "approved",
       "source_refs": [
         {
           "url": "https://modelcontextprotocol.io/specification/2026-07-28",
@@ -603,7 +676,8 @@
           "retrieved_on": "2026-08-25",
           "note": "Source for the tool definition shape used in the registry."
         }
-      ]
+      ],
+      "last_reviewed_by": "0.1.0 gate"
     },
     {
       "id": "media_transcriber",
@@ -623,10 +697,18 @@
         "description": "Transcribes audio and video files and returns timed speech with speaker labels.",
         "input": {
           "type": "object",
-          "required": ["action", "media"],
+          "required": [
+            "action",
+            "media"
+          ],
           "properties": {
             "action": {
-              "enum": ["transcribe", "captions", "speakers", "stream"]
+              "enum": [
+                "transcribe",
+                "captions",
+                "speakers",
+                "stream"
+              ]
             },
             "media": {
               "type": "string"
@@ -663,7 +745,7 @@
         "Keep the original media file. Transcribe from a copy."
       ],
       "runtime": "api",
-      "status": "draft",
+      "status": "approved",
       "source_refs": [
         {
           "url": "https://modelcontextprotocol.io/specification/2026-07-28",
@@ -671,7 +753,8 @@
           "retrieved_on": "2026-08-25",
           "note": "Source for the tool definition shape used in the registry."
         }
-      ]
+      ],
+      "last_reviewed_by": "0.1.0 gate"
     },
     {
       "id": "message_dispatcher",
@@ -691,13 +774,27 @@
         "description": "Sends one notification or event and returns delivery status or a confirmation request.",
         "input": {
           "type": "object",
-          "required": ["action"],
+          "required": [
+            "action"
+          ],
           "properties": {
             "action": {
-              "enum": ["notify", "schedule", "webhook", "confirm"]
+              "enum": [
+                "notify",
+                "schedule",
+                "webhook",
+                "confirm"
+              ]
             },
             "channel": {
-              "enum": ["email", "slack", "discord", "telegram", "whatsapp", "webhook"]
+              "enum": [
+                "email",
+                "slack",
+                "discord",
+                "telegram",
+                "whatsapp",
+                "webhook"
+              ]
             },
             "to": {
               "type": "string"
@@ -717,7 +814,12 @@
           "type": "object",
           "properties": {
             "delivery_status": {
-              "enum": ["queued", "delivered", "failed", "awaiting_confirmation"]
+              "enum": [
+                "queued",
+                "delivered",
+                "failed",
+                "awaiting_confirmation"
+              ]
             },
             "message_id": {
               "type": "string"
@@ -729,10 +831,10 @@
         "Hold for confirmation any message with a financial, contractual, or account effect.",
         "Use only the channels configured for the session.",
         "Never send to a recipient list that was not stated in the session.",
-        "Report delivery status. Do not report an assumed success." 
+        "Report delivery status. Do not report an assumed success."
       ],
       "runtime": "api",
-      "status": "draft",
+      "status": "approved",
       "source_refs": [
         {
           "url": "https://modelcontextprotocol.io/specification/2026-07-28",
@@ -740,7 +842,8 @@
           "retrieved_on": "2026-08-25",
           "note": "Source for the tool definition shape used in the registry."
         }
-      ]
+      ],
+      "last_reviewed_by": "0.1.0 gate"
     }
   ]
 }
