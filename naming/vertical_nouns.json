@@ -1,0 +1,625 @@
+{
+  "schema_version": "1.0",
+  "vertical_nouns": {
+    "web_browser": {
+      "saas-cloud": [
+        "SaaS Competitor Feature & Roadmap Strategy"
+      ],
+      "web3-crypto": [
+        "DeFi Protocol & Competitor Tracking"
+      ],
+      "ecommerce": [
+        "E-Commerce Niche Price & Catalog Strategy"
+      ],
+      "healthcare": [
+        "Clinical Trial & Research Competitor"
+      ],
+      "real-estate": [
+        "Local Zoning & Commercial Property Market"
+      ],
+      "fintech": [
+        "Banking Product & Fintech Yield Competitor"
+      ],
+      "legal-gov": [
+        "Legal Precedent & Court Case Research"
+      ],
+      "edtech": [
+        "Curriculum & Academic Courseware Competitor"
+      ],
+      "gaming": [
+        "Game Patch Notes & Meta Balance"
+      ],
+      "media": [
+        "Streaming Platform Trends & Ratings"
+      ],
+      "supply-chain": [
+        "Freight Shipping Rates & Port Congestion"
+      ],
+      "cybersecurity": [
+        "Dark Web Vulnerability & Threat Feeds"
+      ],
+      "clean-energy": [
+        "Carbon Credit Market & Renewable Subsidy"
+      ],
+      "automotive": [
+        "EV Competitor Pricing & Battery Tech"
+      ],
+      "travel": [
+        "Flight & Hotel Market Pricing Competitor"
+      ],
+      "food-bev": [
+        "Food Commodity Price & Ingredient Supply"
+      ],
+      "hr": [
+        "Salary Benchmark & Job Market Trends"
+      ],
+      "govtech": [
+        "Public Grant & Federal Funding Competitor"
+      ],
+      "fitness": [
+        "Gym Membership & Wearable Tech Market"
+      ],
+      "hardware": [
+        "Component Shortage & Supply Chain"
+      ]
+    },
+    "search_engine": {
+      "saas-cloud": [
+        "Cloud Market Trend & Feature Discovery"
+      ],
+      "web3-crypto": [
+        "Web3 Ecosystem & Tokenomics Trends"
+      ],
+      "ecommerce": [
+        "Retail Market Trend & Supplier Discovery"
+      ],
+      "healthcare": [
+        "Medical Literature & Regulatory Trend Discovery"
+      ],
+      "real-estate": [
+        "Real Estate Development Trend & Land Search"
+      ],
+      "fintech": [
+        "Macroeconomic & Market Sentiment Search"
+      ],
+      "legal-gov": [
+        "Statutory Change & Regulatory Feed Discovery"
+      ],
+      "edtech": [
+        "Scholarly Journal & Literature Review Discovery"
+      ],
+      "gaming": [
+        "Esports Tournament & Gaming Market Discovery"
+      ],
+      "media": [
+        "Viral Topic & Content Idea Discovery"
+      ],
+      "supply-chain": [
+        "Global Supply Chain & Raw Material Discovery"
+      ],
+      "cybersecurity": [
+        "CVE Database & Exploit Discovery"
+      ],
+      "clean-energy": [
+        "Green Technology & Sustainability Grant Discovery"
+      ],
+      "automotive": [
+        "Urban Mobility & Autonomous Vehicle Discovery"
+      ],
+      "travel": [
+        "Destination Trends & Travel Guide Discovery"
+      ],
+      "food-bev": [
+        "Agricultural Tech & Crop Yield Discovery"
+      ],
+      "hr": [
+        "Candidate Sourcing & Talent Pool Discovery"
+      ],
+      "govtech": [
+        "Civic Tech & Community Needs Discovery"
+      ],
+      "fitness": [
+        "Exercise Physiology & Sports Science Discovery"
+      ],
+      "hardware": [
+        "Semiconductor & Hardware Innovation Discovery"
+      ]
+    },
+    "code_interpreter": {
+      "saas-cloud": [
+        "SaaS Churn Rate & LTV Modeling"
+      ],
+      "web3-crypto": [
+        "Smart Contract Gas & Liquidity Strategy"
+      ],
+      "ecommerce": [
+        "Cart Abandonment & Inventory Velocity"
+      ],
+      "healthcare": [
+        "Dosage & Bio-Metric Trial Data Modeling"
+      ],
+      "real-estate": [
+        "Property NOI & Cap Rate Yield Modeling"
+      ],
+      "fintech": [
+        "Portfolio Risk & Loan Amortization"
+      ],
+      "legal-gov": [
+        "Settlement Value & Litigation Risk Modeling"
+      ],
+      "edtech": [
+        "Student Retention & Test Score Analytics"
+      ],
+      "gaming": [
+        "Game Economy & Player Progression"
+      ],
+      "media": [
+        "Box Office & Subscription Revenue"
+      ],
+      "supply-chain": [
+        "Lead Time & Fuel Surcharge Cost"
+      ],
+      "cybersecurity": [
+        "Firewall Rule & Intrusion Rate"
+      ],
+      "clean-energy": [
+        "Solar Yield & Carbon Offset Analytics"
+      ],
+      "automotive": [
+        "Fleet Depreciation & Maintenance Cost"
+      ],
+      "travel": [
+        "Hotel RevPAR & Travel Itinerary Cost"
+      ],
+      "food-bev": [
+        "Recipe Costing & Soil Nutrient Analytics"
+      ],
+      "hr": [
+        "Employee Turnover & Retention Cost"
+      ],
+      "govtech": [
+        "Grant Allocation & Impact Per Dollar"
+      ],
+      "fitness": [
+        "Athletic Performance & Calorie Burn"
+      ],
+      "hardware": [
+        "PCB Manufacturing Yield & Power Usage"
+      ]
+    },
+    "http_client": {
+      "saas-cloud": [
+        "Webhook & API Infrastructure Integration"
+      ],
+      "web3-crypto": [
+        "Blockchain RPC & Node Infrastructure"
+      ],
+      "ecommerce": [
+        "Multi-Channel Store API & Fulfillment"
+      ],
+      "healthcare": [
+        "EHR System Integration & Data Sync"
+      ],
+      "real-estate": [
+        "MLS API & Property Data Integration"
+      ],
+      "fintech": [
+        "Open Banking & Payment Gateway API"
+      ],
+      "legal-gov": [
+        "Court Docket & Public Records API Integration"
+      ],
+      "edtech": [
+        "LMS API & Educational Asset Integration"
+      ],
+      "gaming": [
+        "Steam & Twitch API Data Integration"
+      ],
+      "media": [
+        "CMS & Social Network Distribution API"
+      ],
+      "supply-chain": [
+        "Telematics & Fleet Tracking API Integration"
+      ],
+      "cybersecurity": [
+        "SIEM & Security API Integration"
+      ],
+      "clean-energy": [
+        "Smart Meter Grid API Integration"
+      ],
+      "automotive": [
+        "Connected Vehicle API Integration"
+      ],
+      "travel": [
+        "GDS Flight & Hotel Booking API Integration"
+      ],
+      "food-bev": [
+        "Restaurant POS & Kitchen Display API"
+      ],
+      "hr": [
+        "ATS & Payroll API Integration"
+      ],
+      "govtech": [
+        "Open Government Data API Integration"
+      ],
+      "fitness": [
+        "Fitness Tracker API Integration"
+      ],
+      "hardware": [
+        "IoT Device Cloud & MQTT Gateway API"
+      ]
+    },
+    "file_system": {
+      "saas-cloud": [
+        "Software PRD & Functional Spec"
+      ],
+      "web3-crypto": [
+        "Web3 Protocol Whitepaper & Audit Spec"
+      ],
+      "ecommerce": [
+        "Retail Product Catalog & Inventory Spec"
+      ],
+      "healthcare": [
+        "HIPAA Compliance Audit Document"
+      ],
+      "real-estate": [
+        "Construction Scope of Work & Lease Spec"
+      ],
+      "fintech": [
+        "SEC Filing & Compliance Audit Report"
+      ],
+      "legal-gov": [
+        "NDA & Master Services Contract"
+      ],
+      "edtech": [
+        "Course Syllabus & Accreditation Document"
+      ],
+      "gaming": [
+        "Game Design Document (GDD) & Lore Spec"
+      ],
+      "media": [
+        "Media Pitch Deck & Script Spec"
+      ],
+      "supply-chain": [
+        "Bill of Lading & Customs Manifest"
+      ],
+      "cybersecurity": [
+        "SOC Audit & Incident Response Plan"
+      ],
+      "clean-energy": [
+        "Environmental Impact Assessment"
+      ],
+      "automotive": [
+        "Vehicle Recalls & Engineering Spec"
+      ],
+      "travel": [
+        "Tour Group Itinerary & Voucher Document"
+      ],
+      "food-bev": [
+        "Food Safety (HACCP) Compliance Document"
+      ],
+      "hr": [
+        "Employee Onboarding & Job Description Spec"
+      ],
+      "govtech": [
+        "Grant Proposal & Public Policy Spec"
+      ],
+      "fitness": [
+        "Periodization Training Program"
+      ],
+      "hardware": [
+        "Hardware Bill of Materials (BOM) & Spec"
+      ]
+    },
+    "vector_db": {
+      "saas-cloud": [
+        "Technical Documentation & Knowledge Base"
+      ],
+      "web3-crypto": [
+        "Governance Proposal & DAO History Search"
+      ],
+      "ecommerce": [
+        "Customer Purchase Behavior & Persona Intelligence"
+      ],
+      "healthcare": [
+        "Medical Research Knowledge Base Search"
+      ],
+      "real-estate": [
+        "Land Use Policy & Zoning Law Knowledge"
+      ],
+      "fintech": [
+        "Financial Regulation & Tax Code Knowledge"
+      ],
+      "legal-gov": [
+        "Corporate Contract History & Case Knowledge"
+      ],
+      "edtech": [
+        "Institutional Thesis & Paper Knowledge"
+      ],
+      "gaming": [
+        "Game Engine Assets & Story Knowledge"
+      ],
+      "media": [
+        "Content Archives & Script Library Knowledge"
+      ],
+      "supply-chain": [
+        "Import/Export Customs Regulation Knowledge"
+      ],
+      "cybersecurity": [
+        "Threat Actor Taxonomy & Vector Knowledge"
+      ],
+      "clean-energy": [
+        "Climate Policy & Environmental Law Knowledge"
+      ],
+      "automotive": [
+        "Vehicle Repair & Diagnostic Knowledge"
+      ],
+      "travel": [
+        "Destination Culture & Travel Policy Knowledge"
+      ],
+      "food-bev": [
+        "Recipe Index & Crop Disease Knowledge"
+      ],
+      "hr": [
+        "Internal Company Policy & HR Handbook Knowledge"
+      ],
+      "govtech": [
+        "City Ordinance & Legislative Archive Knowledge"
+      ],
+      "fitness": [
+        "Anatomical & Sports Injury Rehabilitation Knowledge"
+      ],
+      "hardware": [
+        "Firmware Spec & Microcontroller Pinout Knowledge"
+      ]
+    },
+    "vision_ocr": {
+      "saas-cloud": [
+        "UI/UX Wireframe & Architecture Diagram Strategy"
+      ],
+      "web3-crypto": [
+        "On-Chain Transaction & Diagram"
+      ],
+      "ecommerce": [
+        "Supplier Invoice & Packing Slip Layout"
+      ],
+      "healthcare": [
+        "Diagnostic Scan & Medical Chart Layout"
+      ],
+      "real-estate": [
+        "Architectural Blueprint & Site Plan Layout"
+      ],
+      "fintech": [
+        "Bank Statement & Expense Receipt Layout"
+      ],
+      "legal-gov": [
+        "Signed Legal Document & Stamp Verification"
+      ],
+      "edtech": [
+        "Handwritten Exam & Grading Sheet Layout"
+      ],
+      "gaming": [
+        "Game UI Layout & Concept Art Evaluation"
+      ],
+      "media": [
+        "Storyboard & Film Frame Layout"
+      ],
+      "supply-chain": [
+        "Shipping Label & Warehouse Receipt Layout"
+      ],
+      "cybersecurity": [
+        "Network Architecture Map & Topology"
+      ],
+      "clean-energy": [
+        "Utility Bill & Grid Diagram Layout"
+      ],
+      "automotive": [
+        "Car Inspection & Parts Diagram Layout"
+      ],
+      "travel": [
+        "Hotel Receipt & Passport Document Layout"
+      ],
+      "food-bev": [
+        "Food Label & Nutritional Table Layout"
+      ],
+      "hr": [
+        "Candidate Resume & ID Document Layout"
+      ],
+      "govtech": [
+        "Public Document & Census Record Layout"
+      ],
+      "fitness": [
+        "Posture Analysis & Body Composition Chart"
+      ],
+      "hardware": [
+        "Circuit Schematic & PCB Layout"
+      ]
+    },
+    "shell_terminal": {
+      "saas-cloud": [
+        "CI/CD Pipeline & Deployment Flow"
+      ],
+      "web3-crypto": [
+        "Validator Node & Deployment Operations"
+      ],
+      "ecommerce": [
+        "Automated Store Migration & Database Sync"
+      ],
+      "healthcare": [
+        "Lab Server Data Backup & System Admin"
+      ],
+      "real-estate": [
+        "Property Management Server Deployment"
+      ],
+      "fintech": [
+        "Banking Database Migration & Audit Trail"
+      ],
+      "legal-gov": [
+        "Encrypted Legal Document Vault Deployment"
+      ],
+      "edtech": [
+        "Campus Server & Online Portal Maintenance"
+      ],
+      "gaming": [
+        "Game Server Provisioning & Multiplayer"
+      ],
+      "media": [
+        "Automated Video Render Queue & Server"
+      ],
+      "supply-chain": [
+        "Automated Fleet Routing Server Admin"
+      ],
+      "cybersecurity": [
+        "Automated Threat Mitigation & Patch Deployment"
+      ],
+      "clean-energy": [
+        "Microgrid Controller System Admin"
+      ],
+      "automotive": [
+        "OTA Firmware Update Deployment"
+      ],
+      "travel": [
+        "Booking System Database Admin"
+      ],
+      "food-bev": [
+        "Smart Farm IoT Sensor System Admin"
+      ],
+      "hr": [
+        "HR Data Encryption & Vault Admin"
+      ],
+      "govtech": [
+        "Public Database Portal Admin"
+      ],
+      "fitness": [
+        "Gym Access Control System Admin"
+      ],
+      "hardware": [
+        "IoT Device OTA Firmware Flashing"
+      ]
+    },
+    "media_transcriber": {
+      "saas-cloud": [
+        "Client Feature Request & Feedback Mining"
+      ],
+      "web3-crypto": [
+        "Protocol Governance Call"
+      ],
+      "ecommerce": [
+        "Customer Focus Group Transcript"
+      ],
+      "healthcare": [
+        "Patient Consultation & Clinical Notes"
+      ],
+      "real-estate": [
+        "On-Site Construction Briefing Audio"
+      ],
+      "fintech": [
+        "Earnings Call & Investment Briefing"
+      ],
+      "legal-gov": [
+        "Court Deposition & Client Interview Audio"
+      ],
+      "edtech": [
+        "Classroom Lecture & Seminar Audio"
+      ],
+      "gaming": [
+        "Playtest Feedback & Voice Chat Audio"
+      ],
+      "media": [
+        "Film Shoot Audio & Podcast Interview"
+      ],
+      "supply-chain": [
+        "Warehouse Operations Audio Log"
+      ],
+      "cybersecurity": [
+        "Incident Debriefing Audio Transcript"
+      ],
+      "clean-energy": [
+        "Sustainability Townhall Audio"
+      ],
+      "automotive": [
+        "Driver Safety Audio Log"
+      ],
+      "travel": [
+        "Traveler Feedback & Tour Guide Audio"
+      ],
+      "food-bev": [
+        "Farm Field Inspector Audio Log"
+      ],
+      "hr": [
+        "Exit Interview & Candidate Audio Log"
+      ],
+      "govtech": [
+        "City Council & Public Hearing Audio"
+      ],
+      "fitness": [
+        "Athlete Coaching & Debrief Audio"
+      ],
+      "hardware": [
+        "Hardware Stress Test Audio Log"
+      ]
+    },
+    "message_dispatcher": {
+      "saas-cloud": [
+        "Agile Sprint Release & Notification"
+      ],
+      "web3-crypto": [
+        "DAO Community Governance Alert"
+      ],
+      "ecommerce": [
+        "Back-in-Stock & Promotional Campaign"
+      ],
+      "healthcare": [
+        "Patient Appointment & Care Alert"
+      ],
+      "real-estate": [
+        "Tenant Notice & Subcontractor Schedule"
+      ],
+      "fintech": [
+        "Fraud Detection & Margin Call Alert"
+      ],
+      "legal-gov": [
+        "Filing Deadline & Regulatory Compliance"
+      ],
+      "edtech": [
+        "Parent-Teacher & Student Assignment"
+      ],
+      "gaming": [
+        "Community Event & Server Maintenance"
+      ],
+      "media": [
+        "Press Release & Media Asset Distribution"
+      ],
+      "supply-chain": [
+        "Shipment Tracking & Delay Alert"
+      ],
+      "cybersecurity": [
+        "Critical Security Breach Alert"
+      ],
+      "clean-energy": [
+        "Grid Outage & Carbon Offset Milestone"
+      ],
+      "automotive": [
+        "Vehicle Maintenance & Fleet Alert"
+      ],
+      "travel": [
+        "Flight Delay & Booking Confirmation"
+      ],
+      "food-bev": [
+        "Inventory Spoilage & Order"
+      ],
+      "hr": [
+        "Interview Schedule & Offer Letter"
+      ],
+      "govtech": [
+        "Community Emergency & Public Notice"
+      ],
+      "fitness": [
+        "Workout Reminder & Progress Milestone"
+      ],
+      "hardware": [
+        "Hardware Telemetry & Thermal Fault Alert"
+      ]
+    }
+  }
+}

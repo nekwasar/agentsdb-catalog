@@ -1,0 +1,126 @@
+{
+  "schema_version": "1.0",
+  "overrides": [
+    {
+      "combination": {
+        "role_id": "project-strategist",
+        "tool_id": "web_browser",
+        "vertical_id": "saas-cloud"
+      },
+      "title": "SaaS Competitor Feature & Roadmap Strategy Agent",
+      "summary": "Curated title from the product specification. Preserves the strategy framing for SaaS competitor analysis.",
+      "reason": "Golden-set pattern uses a role-specific closing word for this cell.",
+      "status": "draft"
+    },
+    {
+      "combination": {
+        "role_id": "project-strategist",
+        "tool_id": "web_browser",
+        "vertical_id": "web3-crypto"
+      },
+      "title": "DeFi Protocol & Competitor Tracking Agent",
+      "summary": "Curated title from the product specification. Preserves the agent framing for protocol tracking.",
+      "reason": "Golden-set pattern uses a role-specific closing word for this cell.",
+      "status": "draft"
+    },
+    {
+      "combination": {
+        "role_id": "project-strategist",
+        "tool_id": "web_browser",
+        "vertical_id": "ecommerce"
+      },
+      "title": "E-Commerce Niche Price & Catalog Strategy Agent",
+      "summary": "Curated title from the product specification. Preserves the strategy framing for retail price discovery.",
+      "reason": "Golden-set pattern uses a role-specific closing word for this cell.",
+      "status": "draft"
+    },
+    {
+      "combination": {
+        "role_id": "project-strategist",
+        "tool_id": "search_engine",
+        "vertical_id": "web3-crypto"
+      },
+      "title": "Web3 Ecosystem & Tokenomics Trends Strategist",
+      "summary": "Curated title from the product specification. Preserves the strategist framing for ecosystem trends.",
+      "reason": "Golden-set pattern uses a role-specific closing word for this cell.",
+      "status": "draft"
+    },
+    {
+      "combination": {
+        "role_id": "project-strategist",
+        "tool_id": "code_interpreter",
+        "vertical_id": "web3-crypto"
+      },
+      "title": "Smart Contract Gas & Liquidity Strategy Calculator",
+      "summary": "Curated title from the product specification. Preserves the calculator framing for gas and liquidity math.",
+      "reason": "Golden-set pattern uses a role-specific closing word for this cell.",
+      "status": "draft"
+    },
+    {
+      "combination": {
+        "role_id": "project-strategist",
+        "tool_id": "vector_db",
+        "vertical_id": "saas-cloud"
+      },
+      "title": "Technical Documentation & Knowledge Base Strategist",
+      "summary": "Curated title from the product specification. Preserves the strategist framing for documentation retrieval.",
+      "reason": "Golden-set pattern uses a role-specific closing word for this cell.",
+      "status": "draft"
+    },
+    {
+      "combination": {
+        "role_id": "project-strategist",
+        "tool_id": "vision_ocr",
+        "vertical_id": "saas-cloud"
+      },
+      "title": "UI/UX Wireframe & Architecture Diagram Strategy Agent",
+      "summary": "Curated title from the product specification. Preserves the strategy framing for diagram review.",
+      "reason": "Golden-set pattern uses a role-specific closing word for this cell.",
+      "status": "draft"
+    },
+    {
+      "combination": {
+        "role_id": "project-strategist",
+        "tool_id": "media_transcriber",
+        "vertical_id": "saas-cloud"
+      },
+      "title": "Client Feature Request & Feedback Mining Agent",
+      "summary": "Curated title from the product specification. Preserves the mining framing for feature feedback.",
+      "reason": "Golden-set pattern uses a role-specific closing word for this cell.",
+      "status": "draft"
+    },
+    {
+      "combination": {
+        "role_id": "project-strategist",
+        "tool_id": "media_transcriber",
+        "vertical_id": "web3-crypto"
+      },
+      "title": "Protocol Governance Call Summarizer",
+      "summary": "Curated title from the product specification. Preserves the summarizer framing for council calls.",
+      "reason": "Golden-set pattern uses a role-specific closing word for this cell.",
+      "status": "draft"
+    },
+    {
+      "combination": {
+        "role_id": "project-strategist",
+        "tool_id": "message_dispatcher",
+        "vertical_id": "saas-cloud"
+      },
+      "title": "Agile Sprint Release & Notification Strategist",
+      "summary": "Curated title from the product specification. Preserves the strategist framing for release notification.",
+      "reason": "Golden-set pattern uses a role-specific closing word for this cell.",
+      "status": "draft"
+    },
+    {
+      "combination": {
+        "role_id": "project-strategist",
+        "tool_id": "message_dispatcher",
+        "vertical_id": "media"
+      },
+      "title": "Press Release & Media Asset Distribution Agent",
+      "summary": "Curated title from the product specification. Preserves the agent framing for press distribution.",
+      "reason": "Golden-set pattern uses a role-specific closing word for this cell.",
+      "status": "draft"
+    }
+  ]
+}

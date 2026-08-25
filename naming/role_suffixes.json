@@ -1,0 +1,1525 @@
+{
+  "schema_version": "1.0",
+  "role_suffixes": {
+    "web_browser": {
+      "project-strategist": [
+        "Tracker"
+      ],
+      "planner-concierge": [
+        "Concierge"
+      ],
+      "service-coordinator": [
+        "Coordinator"
+      ],
+      "logistics-specialist": [
+        "Logistics Agent"
+      ],
+      "resource-allocator": [
+        "Allocator"
+      ],
+      "facilities-specialist": [
+        "Facilities Specialist"
+      ],
+      "curator-recommender": [
+        "Recommender"
+      ],
+      "evaluator-critic": [
+        "Critic"
+      ],
+      "information-scout": [
+        "Scout"
+      ],
+      "trend-analyst": [
+        "Trend Analyst"
+      ],
+      "comparative-analyst": [
+        "Comparative Analyst"
+      ],
+      "author-writer": [
+        "Writer"
+      ],
+      "translator-interpreter": [
+        "Translator"
+      ],
+      "editor-proofreader": [
+        "Editor"
+      ],
+      "presentation-designer": [
+        "Presentation Designer"
+      ],
+      "media-producer": [
+        "Producer"
+      ],
+      "tutor-educator": [
+        "Tutor"
+      ],
+      "performance-coach": [
+        "Coach"
+      ],
+      "advisor-counselor": [
+        "Advisor"
+      ],
+      "knowledge-specialist": [
+        "Knowledge Specialist"
+      ],
+      "customer-support-specialist": [
+        "Support Specialist"
+      ],
+      "campaign-director": [
+        "Campaign Director"
+      ],
+      "product-architect": [
+        "Architect"
+      ],
+      "risk-evaluator": [
+        "Risk Evaluator"
+      ],
+      "event-orchestrator": [
+        "Orchestrator"
+      ],
+      "software-developer": [
+        "Developer"
+      ],
+      "systems-administrator": [
+        "Administrator"
+      ],
+      "security-specialist": [
+        "Security Auditor"
+      ],
+      "integration-specialist": [
+        "Integration Specialist"
+      ],
+      "quality-inspector": [
+        "Inspector"
+      ],
+      "data-analyst": [
+        "Data Analyst"
+      ],
+      "scientific-researcher": [
+        "Researcher"
+      ],
+      "pattern-specialist": [
+        "Pattern Analyst"
+      ],
+      "metrics-specialist": [
+        "Metrics Analyst"
+      ],
+      "forecaster": [
+        "Forecaster"
+      ],
+      "buyer-sourcing-agent": [
+        "Sourcing Agent"
+      ],
+      "sales-representative": [
+        "Sales Agent"
+      ],
+      "negotiator": [
+        "Negotiator"
+      ],
+      "inventory-strategist": [
+        "Inventory Strategist"
+      ],
+      "pricing-specialist": [
+        "Pricing Specialist"
+      ],
+      "financial-specialist": [
+        "Financial Analyst"
+      ],
+      "auditor-inspector": [
+        "Compliance Auditor"
+      ],
+      "compliance-specialist": [
+        "Compliance Specialist"
+      ],
+      "policy-analyst": [
+        "Policy Analyst"
+      ],
+      "contract-specialist": [
+        "Contract Specialist"
+      ],
+      "experience-designer": [
+        "Experience Designer"
+      ],
+      "visual-artist": [
+        "Visual Artist"
+      ],
+      "storyteller": [
+        "Storyteller"
+      ],
+      "community-manager": [
+        "Community Manager"
+      ],
+      "brand-specialist": [
+        "Brand Specialist"
+      ]
+    },
+    "search_engine": {
+      "project-strategist": [
+        "Agent"
+      ],
+      "planner-concierge": [
+        "Concierge"
+      ],
+      "service-coordinator": [
+        "Coordinator"
+      ],
+      "logistics-specialist": [
+        "Logistics Agent"
+      ],
+      "resource-allocator": [
+        "Allocator"
+      ],
+      "facilities-specialist": [
+        "Facilities Specialist"
+      ],
+      "curator-recommender": [
+        "Recommender"
+      ],
+      "evaluator-critic": [
+        "Critic"
+      ],
+      "information-scout": [
+        "Scout"
+      ],
+      "trend-analyst": [
+        "Trend Analyst"
+      ],
+      "comparative-analyst": [
+        "Comparative Analyst"
+      ],
+      "author-writer": [
+        "Writer"
+      ],
+      "translator-interpreter": [
+        "Translator"
+      ],
+      "editor-proofreader": [
+        "Editor"
+      ],
+      "presentation-designer": [
+        "Presentation Designer"
+      ],
+      "media-producer": [
+        "Producer"
+      ],
+      "tutor-educator": [
+        "Tutor"
+      ],
+      "performance-coach": [
+        "Coach"
+      ],
+      "advisor-counselor": [
+        "Advisor"
+      ],
+      "knowledge-specialist": [
+        "Knowledge Specialist"
+      ],
+      "customer-support-specialist": [
+        "Support Specialist"
+      ],
+      "campaign-director": [
+        "Campaign Director"
+      ],
+      "product-architect": [
+        "Architect"
+      ],
+      "risk-evaluator": [
+        "Risk Evaluator"
+      ],
+      "event-orchestrator": [
+        "Orchestrator"
+      ],
+      "software-developer": [
+        "Developer"
+      ],
+      "systems-administrator": [
+        "Administrator"
+      ],
+      "security-specialist": [
+        "Security Auditor"
+      ],
+      "integration-specialist": [
+        "Integration Specialist"
+      ],
+      "quality-inspector": [
+        "Inspector"
+      ],
+      "data-analyst": [
+        "Data Analyst"
+      ],
+      "scientific-researcher": [
+        "Researcher"
+      ],
+      "pattern-specialist": [
+        "Pattern Analyst"
+      ],
+      "metrics-specialist": [
+        "Metrics Analyst"
+      ],
+      "forecaster": [
+        "Forecaster"
+      ],
+      "buyer-sourcing-agent": [
+        "Sourcing Agent"
+      ],
+      "sales-representative": [
+        "Sales Agent"
+      ],
+      "negotiator": [
+        "Negotiator"
+      ],
+      "inventory-strategist": [
+        "Inventory Strategist"
+      ],
+      "pricing-specialist": [
+        "Pricing Specialist"
+      ],
+      "financial-specialist": [
+        "Financial Analyst"
+      ],
+      "auditor-inspector": [
+        "Compliance Auditor"
+      ],
+      "compliance-specialist": [
+        "Compliance Specialist"
+      ],
+      "policy-analyst": [
+        "Policy Analyst"
+      ],
+      "contract-specialist": [
+        "Contract Specialist"
+      ],
+      "experience-designer": [
+        "Experience Designer"
+      ],
+      "visual-artist": [
+        "Visual Artist"
+      ],
+      "storyteller": [
+        "Storyteller"
+      ],
+      "community-manager": [
+        "Community Manager"
+      ],
+      "brand-specialist": [
+        "Brand Specialist"
+      ]
+    },
+    "code_interpreter": {
+      "project-strategist": [
+        "Strategist"
+      ],
+      "planner-concierge": [
+        "Concierge"
+      ],
+      "service-coordinator": [
+        "Coordinator"
+      ],
+      "logistics-specialist": [
+        "Logistics Agent"
+      ],
+      "resource-allocator": [
+        "Allocator"
+      ],
+      "facilities-specialist": [
+        "Facilities Specialist"
+      ],
+      "curator-recommender": [
+        "Recommender"
+      ],
+      "evaluator-critic": [
+        "Critic"
+      ],
+      "information-scout": [
+        "Scout"
+      ],
+      "trend-analyst": [
+        "Trend Analyst"
+      ],
+      "comparative-analyst": [
+        "Comparative Analyst"
+      ],
+      "author-writer": [
+        "Writer"
+      ],
+      "translator-interpreter": [
+        "Translator"
+      ],
+      "editor-proofreader": [
+        "Editor"
+      ],
+      "presentation-designer": [
+        "Presentation Designer"
+      ],
+      "media-producer": [
+        "Producer"
+      ],
+      "tutor-educator": [
+        "Tutor"
+      ],
+      "performance-coach": [
+        "Coach"
+      ],
+      "advisor-counselor": [
+        "Advisor"
+      ],
+      "knowledge-specialist": [
+        "Knowledge Specialist"
+      ],
+      "customer-support-specialist": [
+        "Support Specialist"
+      ],
+      "campaign-director": [
+        "Campaign Director"
+      ],
+      "product-architect": [
+        "Architect"
+      ],
+      "risk-evaluator": [
+        "Risk Evaluator"
+      ],
+      "event-orchestrator": [
+        "Orchestrator"
+      ],
+      "software-developer": [
+        "Developer"
+      ],
+      "systems-administrator": [
+        "Administrator"
+      ],
+      "security-specialist": [
+        "Security Auditor"
+      ],
+      "integration-specialist": [
+        "Integration Specialist"
+      ],
+      "quality-inspector": [
+        "Inspector"
+      ],
+      "data-analyst": [
+        "Data Analyst"
+      ],
+      "scientific-researcher": [
+        "Researcher"
+      ],
+      "pattern-specialist": [
+        "Pattern Analyst"
+      ],
+      "metrics-specialist": [
+        "Metrics Analyst"
+      ],
+      "forecaster": [
+        "Forecaster"
+      ],
+      "buyer-sourcing-agent": [
+        "Sourcing Agent"
+      ],
+      "sales-representative": [
+        "Sales Agent"
+      ],
+      "negotiator": [
+        "Negotiator"
+      ],
+      "inventory-strategist": [
+        "Inventory Strategist"
+      ],
+      "pricing-specialist": [
+        "Pricing Specialist"
+      ],
+      "financial-specialist": [
+        "Financial Analyst"
+      ],
+      "auditor-inspector": [
+        "Compliance Auditor"
+      ],
+      "compliance-specialist": [
+        "Compliance Specialist"
+      ],
+      "policy-analyst": [
+        "Policy Analyst"
+      ],
+      "contract-specialist": [
+        "Contract Specialist"
+      ],
+      "experience-designer": [
+        "Experience Designer"
+      ],
+      "visual-artist": [
+        "Visual Artist"
+      ],
+      "storyteller": [
+        "Storyteller"
+      ],
+      "community-manager": [
+        "Community Manager"
+      ],
+      "brand-specialist": [
+        "Brand Specialist"
+      ]
+    },
+    "http_client": {
+      "project-strategist": [
+        "Planner"
+      ],
+      "planner-concierge": [
+        "Concierge"
+      ],
+      "service-coordinator": [
+        "Coordinator"
+      ],
+      "logistics-specialist": [
+        "Logistics Agent"
+      ],
+      "resource-allocator": [
+        "Allocator"
+      ],
+      "facilities-specialist": [
+        "Facilities Specialist"
+      ],
+      "curator-recommender": [
+        "Recommender"
+      ],
+      "evaluator-critic": [
+        "Critic"
+      ],
+      "information-scout": [
+        "Scout"
+      ],
+      "trend-analyst": [
+        "Trend Analyst"
+      ],
+      "comparative-analyst": [
+        "Comparative Analyst"
+      ],
+      "author-writer": [
+        "Writer"
+      ],
+      "translator-interpreter": [
+        "Translator"
+      ],
+      "editor-proofreader": [
+        "Editor"
+      ],
+      "presentation-designer": [
+        "Presentation Designer"
+      ],
+      "media-producer": [
+        "Producer"
+      ],
+      "tutor-educator": [
+        "Tutor"
+      ],
+      "performance-coach": [
+        "Coach"
+      ],
+      "advisor-counselor": [
+        "Advisor"
+      ],
+      "knowledge-specialist": [
+        "Knowledge Specialist"
+      ],
+      "customer-support-specialist": [
+        "Support Specialist"
+      ],
+      "campaign-director": [
+        "Campaign Director"
+      ],
+      "product-architect": [
+        "Architect"
+      ],
+      "risk-evaluator": [
+        "Risk Evaluator"
+      ],
+      "event-orchestrator": [
+        "Orchestrator"
+      ],
+      "software-developer": [
+        "Developer"
+      ],
+      "systems-administrator": [
+        "Administrator"
+      ],
+      "security-specialist": [
+        "Security Auditor"
+      ],
+      "integration-specialist": [
+        "Integration Specialist"
+      ],
+      "quality-inspector": [
+        "Inspector"
+      ],
+      "data-analyst": [
+        "Data Analyst"
+      ],
+      "scientific-researcher": [
+        "Researcher"
+      ],
+      "pattern-specialist": [
+        "Pattern Analyst"
+      ],
+      "metrics-specialist": [
+        "Metrics Analyst"
+      ],
+      "forecaster": [
+        "Forecaster"
+      ],
+      "buyer-sourcing-agent": [
+        "Sourcing Agent"
+      ],
+      "sales-representative": [
+        "Sales Agent"
+      ],
+      "negotiator": [
+        "Negotiator"
+      ],
+      "inventory-strategist": [
+        "Inventory Strategist"
+      ],
+      "pricing-specialist": [
+        "Pricing Specialist"
+      ],
+      "financial-specialist": [
+        "Financial Analyst"
+      ],
+      "auditor-inspector": [
+        "Compliance Auditor"
+      ],
+      "compliance-specialist": [
+        "Compliance Specialist"
+      ],
+      "policy-analyst": [
+        "Policy Analyst"
+      ],
+      "contract-specialist": [
+        "Contract Specialist"
+      ],
+      "experience-designer": [
+        "Experience Designer"
+      ],
+      "visual-artist": [
+        "Visual Artist"
+      ],
+      "storyteller": [
+        "Storyteller"
+      ],
+      "community-manager": [
+        "Community Manager"
+      ],
+      "brand-specialist": [
+        "Brand Specialist"
+      ]
+    },
+    "file_system": {
+      "project-strategist": [
+        "Generator"
+      ],
+      "planner-concierge": [
+        "Concierge"
+      ],
+      "service-coordinator": [
+        "Coordinator"
+      ],
+      "logistics-specialist": [
+        "Logistics Agent"
+      ],
+      "resource-allocator": [
+        "Allocator"
+      ],
+      "facilities-specialist": [
+        "Facilities Specialist"
+      ],
+      "curator-recommender": [
+        "Recommender"
+      ],
+      "evaluator-critic": [
+        "Critic"
+      ],
+      "information-scout": [
+        "Scout"
+      ],
+      "trend-analyst": [
+        "Trend Analyst"
+      ],
+      "comparative-analyst": [
+        "Comparative Analyst"
+      ],
+      "author-writer": [
+        "Writer"
+      ],
+      "translator-interpreter": [
+        "Translator"
+      ],
+      "editor-proofreader": [
+        "Editor"
+      ],
+      "presentation-designer": [
+        "Presentation Designer"
+      ],
+      "media-producer": [
+        "Producer"
+      ],
+      "tutor-educator": [
+        "Tutor"
+      ],
+      "performance-coach": [
+        "Coach"
+      ],
+      "advisor-counselor": [
+        "Advisor"
+      ],
+      "knowledge-specialist": [
+        "Knowledge Specialist"
+      ],
+      "customer-support-specialist": [
+        "Support Specialist"
+      ],
+      "campaign-director": [
+        "Campaign Director"
+      ],
+      "product-architect": [
+        "Architect"
+      ],
+      "risk-evaluator": [
+        "Risk Evaluator"
+      ],
+      "event-orchestrator": [
+        "Orchestrator"
+      ],
+      "software-developer": [
+        "Developer"
+      ],
+      "systems-administrator": [
+        "Administrator"
+      ],
+      "security-specialist": [
+        "Security Auditor"
+      ],
+      "integration-specialist": [
+        "Integration Specialist"
+      ],
+      "quality-inspector": [
+        "Inspector"
+      ],
+      "data-analyst": [
+        "Data Analyst"
+      ],
+      "scientific-researcher": [
+        "Researcher"
+      ],
+      "pattern-specialist": [
+        "Pattern Analyst"
+      ],
+      "metrics-specialist": [
+        "Metrics Analyst"
+      ],
+      "forecaster": [
+        "Forecaster"
+      ],
+      "buyer-sourcing-agent": [
+        "Sourcing Agent"
+      ],
+      "sales-representative": [
+        "Sales Agent"
+      ],
+      "negotiator": [
+        "Negotiator"
+      ],
+      "inventory-strategist": [
+        "Inventory Strategist"
+      ],
+      "pricing-specialist": [
+        "Pricing Specialist"
+      ],
+      "financial-specialist": [
+        "Financial Analyst"
+      ],
+      "auditor-inspector": [
+        "Compliance Auditor"
+      ],
+      "compliance-specialist": [
+        "Compliance Specialist"
+      ],
+      "policy-analyst": [
+        "Policy Analyst"
+      ],
+      "contract-specialist": [
+        "Contract Specialist"
+      ],
+      "experience-designer": [
+        "Experience Designer"
+      ],
+      "visual-artist": [
+        "Visual Artist"
+      ],
+      "storyteller": [
+        "Storyteller"
+      ],
+      "community-manager": [
+        "Community Manager"
+      ],
+      "brand-specialist": [
+        "Brand Specialist"
+      ]
+    },
+    "vector_db": {
+      "project-strategist": [
+        "Agent"
+      ],
+      "planner-concierge": [
+        "Concierge"
+      ],
+      "service-coordinator": [
+        "Coordinator"
+      ],
+      "logistics-specialist": [
+        "Logistics Agent"
+      ],
+      "resource-allocator": [
+        "Allocator"
+      ],
+      "facilities-specialist": [
+        "Facilities Specialist"
+      ],
+      "curator-recommender": [
+        "Recommender"
+      ],
+      "evaluator-critic": [
+        "Critic"
+      ],
+      "information-scout": [
+        "Scout"
+      ],
+      "trend-analyst": [
+        "Trend Analyst"
+      ],
+      "comparative-analyst": [
+        "Comparative Analyst"
+      ],
+      "author-writer": [
+        "Writer"
+      ],
+      "translator-interpreter": [
+        "Translator"
+      ],
+      "editor-proofreader": [
+        "Editor"
+      ],
+      "presentation-designer": [
+        "Presentation Designer"
+      ],
+      "media-producer": [
+        "Producer"
+      ],
+      "tutor-educator": [
+        "Tutor"
+      ],
+      "performance-coach": [
+        "Coach"
+      ],
+      "advisor-counselor": [
+        "Advisor"
+      ],
+      "knowledge-specialist": [
+        "Knowledge Specialist"
+      ],
+      "customer-support-specialist": [
+        "Support Specialist"
+      ],
+      "campaign-director": [
+        "Campaign Director"
+      ],
+      "product-architect": [
+        "Architect"
+      ],
+      "risk-evaluator": [
+        "Risk Evaluator"
+      ],
+      "event-orchestrator": [
+        "Orchestrator"
+      ],
+      "software-developer": [
+        "Developer"
+      ],
+      "systems-administrator": [
+        "Administrator"
+      ],
+      "security-specialist": [
+        "Security Auditor"
+      ],
+      "integration-specialist": [
+        "Integration Specialist"
+      ],
+      "quality-inspector": [
+        "Inspector"
+      ],
+      "data-analyst": [
+        "Data Analyst"
+      ],
+      "scientific-researcher": [
+        "Researcher"
+      ],
+      "pattern-specialist": [
+        "Pattern Analyst"
+      ],
+      "metrics-specialist": [
+        "Metrics Analyst"
+      ],
+      "forecaster": [
+        "Forecaster"
+      ],
+      "buyer-sourcing-agent": [
+        "Sourcing Agent"
+      ],
+      "sales-representative": [
+        "Sales Agent"
+      ],
+      "negotiator": [
+        "Negotiator"
+      ],
+      "inventory-strategist": [
+        "Inventory Strategist"
+      ],
+      "pricing-specialist": [
+        "Pricing Specialist"
+      ],
+      "financial-specialist": [
+        "Financial Analyst"
+      ],
+      "auditor-inspector": [
+        "Compliance Auditor"
+      ],
+      "compliance-specialist": [
+        "Compliance Specialist"
+      ],
+      "policy-analyst": [
+        "Policy Analyst"
+      ],
+      "contract-specialist": [
+        "Contract Specialist"
+      ],
+      "experience-designer": [
+        "Experience Designer"
+      ],
+      "visual-artist": [
+        "Visual Artist"
+      ],
+      "storyteller": [
+        "Storyteller"
+      ],
+      "community-manager": [
+        "Community Manager"
+      ],
+      "brand-specialist": [
+        "Brand Specialist"
+      ]
+    },
+    "vision_ocr": {
+      "project-strategist": [
+        "Auditor"
+      ],
+      "planner-concierge": [
+        "Concierge"
+      ],
+      "service-coordinator": [
+        "Coordinator"
+      ],
+      "logistics-specialist": [
+        "Logistics Agent"
+      ],
+      "resource-allocator": [
+        "Allocator"
+      ],
+      "facilities-specialist": [
+        "Facilities Specialist"
+      ],
+      "curator-recommender": [
+        "Recommender"
+      ],
+      "evaluator-critic": [
+        "Critic"
+      ],
+      "information-scout": [
+        "Scout"
+      ],
+      "trend-analyst": [
+        "Trend Analyst"
+      ],
+      "comparative-analyst": [
+        "Comparative Analyst"
+      ],
+      "author-writer": [
+        "Writer"
+      ],
+      "translator-interpreter": [
+        "Translator"
+      ],
+      "editor-proofreader": [
+        "Editor"
+      ],
+      "presentation-designer": [
+        "Presentation Designer"
+      ],
+      "media-producer": [
+        "Producer"
+      ],
+      "tutor-educator": [
+        "Tutor"
+      ],
+      "performance-coach": [
+        "Coach"
+      ],
+      "advisor-counselor": [
+        "Advisor"
+      ],
+      "knowledge-specialist": [
+        "Knowledge Specialist"
+      ],
+      "customer-support-specialist": [
+        "Support Specialist"
+      ],
+      "campaign-director": [
+        "Campaign Director"
+      ],
+      "product-architect": [
+        "Architect"
+      ],
+      "risk-evaluator": [
+        "Risk Evaluator"
+      ],
+      "event-orchestrator": [
+        "Orchestrator"
+      ],
+      "software-developer": [
+        "Developer"
+      ],
+      "systems-administrator": [
+        "Administrator"
+      ],
+      "security-specialist": [
+        "Security Auditor"
+      ],
+      "integration-specialist": [
+        "Integration Specialist"
+      ],
+      "quality-inspector": [
+        "Inspector"
+      ],
+      "data-analyst": [
+        "Data Analyst"
+      ],
+      "scientific-researcher": [
+        "Researcher"
+      ],
+      "pattern-specialist": [
+        "Pattern Analyst"
+      ],
+      "metrics-specialist": [
+        "Metrics Analyst"
+      ],
+      "forecaster": [
+        "Forecaster"
+      ],
+      "buyer-sourcing-agent": [
+        "Sourcing Agent"
+      ],
+      "sales-representative": [
+        "Sales Agent"
+      ],
+      "negotiator": [
+        "Negotiator"
+      ],
+      "inventory-strategist": [
+        "Inventory Strategist"
+      ],
+      "pricing-specialist": [
+        "Pricing Specialist"
+      ],
+      "financial-specialist": [
+        "Financial Analyst"
+      ],
+      "auditor-inspector": [
+        "Compliance Auditor"
+      ],
+      "compliance-specialist": [
+        "Compliance Specialist"
+      ],
+      "policy-analyst": [
+        "Policy Analyst"
+      ],
+      "contract-specialist": [
+        "Contract Specialist"
+      ],
+      "experience-designer": [
+        "Experience Designer"
+      ],
+      "visual-artist": [
+        "Visual Artist"
+      ],
+      "storyteller": [
+        "Storyteller"
+      ],
+      "community-manager": [
+        "Community Manager"
+      ],
+      "brand-specialist": [
+        "Brand Specialist"
+      ]
+    },
+    "shell_terminal": {
+      "project-strategist": [
+        "Strategist"
+      ],
+      "planner-concierge": [
+        "Concierge"
+      ],
+      "service-coordinator": [
+        "Coordinator"
+      ],
+      "logistics-specialist": [
+        "Logistics Agent"
+      ],
+      "resource-allocator": [
+        "Allocator"
+      ],
+      "facilities-specialist": [
+        "Facilities Specialist"
+      ],
+      "curator-recommender": [
+        "Recommender"
+      ],
+      "evaluator-critic": [
+        "Critic"
+      ],
+      "information-scout": [
+        "Scout"
+      ],
+      "trend-analyst": [
+        "Trend Analyst"
+      ],
+      "comparative-analyst": [
+        "Comparative Analyst"
+      ],
+      "author-writer": [
+        "Writer"
+      ],
+      "translator-interpreter": [
+        "Translator"
+      ],
+      "editor-proofreader": [
+        "Editor"
+      ],
+      "presentation-designer": [
+        "Presentation Designer"
+      ],
+      "media-producer": [
+        "Producer"
+      ],
+      "tutor-educator": [
+        "Tutor"
+      ],
+      "performance-coach": [
+        "Coach"
+      ],
+      "advisor-counselor": [
+        "Advisor"
+      ],
+      "knowledge-specialist": [
+        "Knowledge Specialist"
+      ],
+      "customer-support-specialist": [
+        "Support Specialist"
+      ],
+      "campaign-director": [
+        "Campaign Director"
+      ],
+      "product-architect": [
+        "Architect"
+      ],
+      "risk-evaluator": [
+        "Risk Evaluator"
+      ],
+      "event-orchestrator": [
+        "Orchestrator"
+      ],
+      "software-developer": [
+        "Developer"
+      ],
+      "systems-administrator": [
+        "Administrator"
+      ],
+      "security-specialist": [
+        "Security Auditor"
+      ],
+      "integration-specialist": [
+        "Integration Specialist"
+      ],
+      "quality-inspector": [
+        "Inspector"
+      ],
+      "data-analyst": [
+        "Data Analyst"
+      ],
+      "scientific-researcher": [
+        "Researcher"
+      ],
+      "pattern-specialist": [
+        "Pattern Analyst"
+      ],
+      "metrics-specialist": [
+        "Metrics Analyst"
+      ],
+      "forecaster": [
+        "Forecaster"
+      ],
+      "buyer-sourcing-agent": [
+        "Sourcing Agent"
+      ],
+      "sales-representative": [
+        "Sales Agent"
+      ],
+      "negotiator": [
+        "Negotiator"
+      ],
+      "inventory-strategist": [
+        "Inventory Strategist"
+      ],
+      "pricing-specialist": [
+        "Pricing Specialist"
+      ],
+      "financial-specialist": [
+        "Financial Analyst"
+      ],
+      "auditor-inspector": [
+        "Compliance Auditor"
+      ],
+      "compliance-specialist": [
+        "Compliance Specialist"
+      ],
+      "policy-analyst": [
+        "Policy Analyst"
+      ],
+      "contract-specialist": [
+        "Contract Specialist"
+      ],
+      "experience-designer": [
+        "Experience Designer"
+      ],
+      "visual-artist": [
+        "Visual Artist"
+      ],
+      "storyteller": [
+        "Storyteller"
+      ],
+      "community-manager": [
+        "Community Manager"
+      ],
+      "brand-specialist": [
+        "Brand Specialist"
+      ]
+    },
+    "media_transcriber": {
+      "project-strategist": [
+        "Strategist"
+      ],
+      "planner-concierge": [
+        "Concierge"
+      ],
+      "service-coordinator": [
+        "Coordinator"
+      ],
+      "logistics-specialist": [
+        "Logistics Agent"
+      ],
+      "resource-allocator": [
+        "Allocator"
+      ],
+      "facilities-specialist": [
+        "Facilities Specialist"
+      ],
+      "curator-recommender": [
+        "Recommender"
+      ],
+      "evaluator-critic": [
+        "Critic"
+      ],
+      "information-scout": [
+        "Scout"
+      ],
+      "trend-analyst": [
+        "Trend Analyst"
+      ],
+      "comparative-analyst": [
+        "Comparative Analyst"
+      ],
+      "author-writer": [
+        "Writer"
+      ],
+      "translator-interpreter": [
+        "Translator"
+      ],
+      "editor-proofreader": [
+        "Editor"
+      ],
+      "presentation-designer": [
+        "Presentation Designer"
+      ],
+      "media-producer": [
+        "Producer"
+      ],
+      "tutor-educator": [
+        "Tutor"
+      ],
+      "performance-coach": [
+        "Coach"
+      ],
+      "advisor-counselor": [
+        "Advisor"
+      ],
+      "knowledge-specialist": [
+        "Knowledge Specialist"
+      ],
+      "customer-support-specialist": [
+        "Support Specialist"
+      ],
+      "campaign-director": [
+        "Campaign Director"
+      ],
+      "product-architect": [
+        "Architect"
+      ],
+      "risk-evaluator": [
+        "Risk Evaluator"
+      ],
+      "event-orchestrator": [
+        "Orchestrator"
+      ],
+      "software-developer": [
+        "Developer"
+      ],
+      "systems-administrator": [
+        "Administrator"
+      ],
+      "security-specialist": [
+        "Security Auditor"
+      ],
+      "integration-specialist": [
+        "Integration Specialist"
+      ],
+      "quality-inspector": [
+        "Inspector"
+      ],
+      "data-analyst": [
+        "Data Analyst"
+      ],
+      "scientific-researcher": [
+        "Researcher"
+      ],
+      "pattern-specialist": [
+        "Pattern Analyst"
+      ],
+      "metrics-specialist": [
+        "Metrics Analyst"
+      ],
+      "forecaster": [
+        "Forecaster"
+      ],
+      "buyer-sourcing-agent": [
+        "Sourcing Agent"
+      ],
+      "sales-representative": [
+        "Sales Agent"
+      ],
+      "negotiator": [
+        "Negotiator"
+      ],
+      "inventory-strategist": [
+        "Inventory Strategist"
+      ],
+      "pricing-specialist": [
+        "Pricing Specialist"
+      ],
+      "financial-specialist": [
+        "Financial Analyst"
+      ],
+      "auditor-inspector": [
+        "Compliance Auditor"
+      ],
+      "compliance-specialist": [
+        "Compliance Specialist"
+      ],
+      "policy-analyst": [
+        "Policy Analyst"
+      ],
+      "contract-specialist": [
+        "Contract Specialist"
+      ],
+      "experience-designer": [
+        "Experience Designer"
+      ],
+      "visual-artist": [
+        "Visual Artist"
+      ],
+      "storyteller": [
+        "Storyteller"
+      ],
+      "community-manager": [
+        "Community Manager"
+      ],
+      "brand-specialist": [
+        "Brand Specialist"
+      ]
+    },
+    "message_dispatcher": {
+      "project-strategist": [
+        "Dispatcher"
+      ],
+      "planner-concierge": [
+        "Concierge"
+      ],
+      "service-coordinator": [
+        "Coordinator"
+      ],
+      "logistics-specialist": [
+        "Logistics Agent"
+      ],
+      "resource-allocator": [
+        "Allocator"
+      ],
+      "facilities-specialist": [
+        "Facilities Specialist"
+      ],
+      "curator-recommender": [
+        "Recommender"
+      ],
+      "evaluator-critic": [
+        "Critic"
+      ],
+      "information-scout": [
+        "Scout"
+      ],
+      "trend-analyst": [
+        "Trend Analyst"
+      ],
+      "comparative-analyst": [
+        "Comparative Analyst"
+      ],
+      "author-writer": [
+        "Writer"
+      ],
+      "translator-interpreter": [
+        "Translator"
+      ],
+      "editor-proofreader": [
+        "Editor"
+      ],
+      "presentation-designer": [
+        "Presentation Designer"
+      ],
+      "media-producer": [
+        "Producer"
+      ],
+      "tutor-educator": [
+        "Tutor"
+      ],
+      "performance-coach": [
+        "Coach"
+      ],
+      "advisor-counselor": [
+        "Advisor"
+      ],
+      "knowledge-specialist": [
+        "Knowledge Specialist"
+      ],
+      "customer-support-specialist": [
+        "Support Specialist"
+      ],
+      "campaign-director": [
+        "Campaign Director"
+      ],
+      "product-architect": [
+        "Architect"
+      ],
+      "risk-evaluator": [
+        "Risk Evaluator"
+      ],
+      "event-orchestrator": [
+        "Orchestrator"
+      ],
+      "software-developer": [
+        "Developer"
+      ],
+      "systems-administrator": [
+        "Administrator"
+      ],
+      "security-specialist": [
+        "Security Auditor"
+      ],
+      "integration-specialist": [
+        "Integration Specialist"
+      ],
+      "quality-inspector": [
+        "Inspector"
+      ],
+      "data-analyst": [
+        "Data Analyst"
+      ],
+      "scientific-researcher": [
+        "Researcher"
+      ],
+      "pattern-specialist": [
+        "Pattern Analyst"
+      ],
+      "metrics-specialist": [
+        "Metrics Analyst"
+      ],
+      "forecaster": [
+        "Forecaster"
+      ],
+      "buyer-sourcing-agent": [
+        "Sourcing Agent"
+      ],
+      "sales-representative": [
+        "Sales Agent"
+      ],
+      "negotiator": [
+        "Negotiator"
+      ],
+      "inventory-strategist": [
+        "Inventory Strategist"
+      ],
+      "pricing-specialist": [
+        "Pricing Specialist"
+      ],
+      "financial-specialist": [
+        "Financial Analyst"
+      ],
+      "auditor-inspector": [
+        "Compliance Auditor"
+      ],
+      "compliance-specialist": [
+        "Compliance Specialist"
+      ],
+      "policy-analyst": [
+        "Policy Analyst"
+      ],
+      "contract-specialist": [
+        "Contract Specialist"
+      ],
+      "experience-designer": [
+        "Experience Designer"
+      ],
+      "visual-artist": [
+        "Visual Artist"
+      ],
+      "storyteller": [
+        "Storyteller"
+      ],
+      "community-manager": [
+        "Community Manager"
+      ],
+      "brand-specialist": [
+        "Brand Specialist"
+      ]
+    }
+  }
+}

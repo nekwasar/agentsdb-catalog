@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://agentsdb.co/schemas/naming.schema.json",
   "title": "Naming data",
-  "description": "Validates each naming data file. A file matches exactly one of the three shapes.",
+  "description": "Validates each naming data file. A file matches exactly one of the three shapes. Each data file is keyed by tool for the template slot: templates and nouns are keyed tool then vertical; suffixes are keyed tool then role.",
   "oneOf": [
     {
       "$ref": "#/$defs/templatesFile"
@@ -24,20 +24,26 @@
           "$ref": "common.json#/$defs/schemaVersion"
         },
         "tool_templates": {
-          "description": "Title templates per tool. Each template uses both placeholders: {vertical_noun} and {role_suffix}.",
+          "description": "Title templates per tool and vertical. Each template uses both placeholders: {vertical_noun} and {role_suffix}.",
           "type": "object",
           "propertyNames": {
             "$ref": "common.json#/$defs/idString"
           },
           "additionalProperties": {
-            "type": "array",
-            "minItems": 1,
-            "maxItems": 8,
-            "items": {
-              "type": "string",
-              "minLength": 10,
-              "maxLength": 160,
-              "pattern": "\\{vertical_noun\\}.*\\{role_suffix\\}|\\{role_suffix\\}.*\\{vertical_noun\\}"
+            "type": "object",
+            "propertyNames": {
+              "$ref": "common.json#/$defs/idString"
+            },
+            "additionalProperties": {
+              "type": "array",
+              "minItems": 1,
+              "maxItems": 8,
+              "items": {
+                "type": "string",
+                "minLength": 10,
+                "maxLength": 160,
+                "pattern": "\\{vertical_noun\\}.*\\{role_suffix\\}|\\{role_suffix\\}.*\\{vertical_noun\\}"
+              }
             }
           }
         }
@@ -52,20 +58,26 @@
           "$ref": "common.json#/$defs/schemaVersion"
         },
         "vertical_nouns": {
-          "description": "Domain noun phrases per vertical.",
+          "description": "Domain noun phrases per tool and vertical.",
           "type": "object",
           "propertyNames": {
             "$ref": "common.json#/$defs/idString"
           },
           "additionalProperties": {
-            "type": "array",
-            "minItems": 1,
-            "maxItems": 10,
-            "uniqueItems": true,
-            "items": {
-              "type": "string",
-              "minLength": 2,
-              "maxLength": 80
+            "type": "object",
+            "propertyNames": {
+              "$ref": "common.json#/$defs/idString"
+            },
+            "additionalProperties": {
+              "type": "array",
+              "minItems": 1,
+              "maxItems": 10,
+              "uniqueItems": true,
+              "items": {
+                "type": "string",
+                "minLength": 2,
+                "maxLength": 80
+              }
             }
           }
         }
@@ -80,20 +92,26 @@
           "$ref": "common.json#/$defs/schemaVersion"
         },
         "role_suffixes": {
-          "description": "Title suffixes per role.",
+          "description": "Title suffixes per tool and role. The first value is the default used by the naming procedure.",
           "type": "object",
           "propertyNames": {
             "$ref": "common.json#/$defs/idString"
           },
           "additionalProperties": {
-            "type": "array",
-            "minItems": 1,
-            "maxItems": 4,
-            "uniqueItems": true,
-            "items": {
-              "type": "string",
-              "minLength": 4,
-              "maxLength": 120
+            "type": "object",
+            "propertyNames": {
+              "$ref": "common.json#/$defs/idString"
+            },
+            "additionalProperties": {
+              "type": "array",
+              "minItems": 1,
+              "maxItems": 4,
+              "uniqueItems": true,
+              "items": {
+                "type": "string",
+                "minLength": 4,
+                "maxLength": 120
+              }
             }
           }
         }

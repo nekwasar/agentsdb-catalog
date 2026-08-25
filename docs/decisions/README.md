@@ -46,3 +46,4 @@ A decision record documents an architecture decision. The record states what was
 | --- | --- | --- |
 | 0001 | Documentation format | Accepted |
 | 0002 | Validation approach | Accepted |
+| 0003 | Naming procedure shape | Accepted |

@@ -1,0 +1,625 @@
+{
+  "schema_version": "1.0",
+  "tool_templates": {
+    "web_browser": {
+      "saas-cloud": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "web3-crypto": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "ecommerce": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "healthcare": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "real-estate": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "fintech": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "legal-gov": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "edtech": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "gaming": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "media": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "supply-chain": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "cybersecurity": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "clean-energy": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "automotive": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "travel": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "food-bev": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "hr": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "govtech": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "fitness": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "hardware": [
+        "{vertical_noun} {role_suffix}"
+      ]
+    },
+    "search_engine": {
+      "saas-cloud": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "web3-crypto": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "ecommerce": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "healthcare": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "real-estate": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "fintech": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "legal-gov": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "edtech": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "gaming": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "media": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "supply-chain": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "cybersecurity": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "clean-energy": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "automotive": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "travel": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "food-bev": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "hr": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "govtech": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "fitness": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "hardware": [
+        "{vertical_noun} {role_suffix}"
+      ]
+    },
+    "code_interpreter": {
+      "saas-cloud": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "web3-crypto": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "ecommerce": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "healthcare": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "real-estate": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "fintech": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "legal-gov": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "edtech": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "gaming": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "media": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "supply-chain": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "cybersecurity": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "clean-energy": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "automotive": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "travel": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "food-bev": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "hr": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "govtech": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "fitness": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "hardware": [
+        "{vertical_noun} {role_suffix}"
+      ]
+    },
+    "http_client": {
+      "saas-cloud": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "web3-crypto": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "ecommerce": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "healthcare": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "real-estate": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "fintech": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "legal-gov": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "edtech": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "gaming": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "media": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "supply-chain": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "cybersecurity": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "clean-energy": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "automotive": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "travel": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "food-bev": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "hr": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "govtech": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "fitness": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "hardware": [
+        "{vertical_noun} {role_suffix}"
+      ]
+    },
+    "file_system": {
+      "saas-cloud": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "web3-crypto": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "ecommerce": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "healthcare": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "real-estate": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "fintech": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "legal-gov": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "edtech": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "gaming": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "media": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "supply-chain": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "cybersecurity": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "clean-energy": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "automotive": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "travel": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "food-bev": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "hr": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "govtech": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "fitness": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "hardware": [
+        "{vertical_noun} {role_suffix}"
+      ]
+    },
+    "vector_db": {
+      "saas-cloud": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "web3-crypto": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "ecommerce": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "healthcare": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "real-estate": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "fintech": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "legal-gov": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "edtech": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "gaming": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "media": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "supply-chain": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "cybersecurity": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "clean-energy": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "automotive": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "travel": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "food-bev": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "hr": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "govtech": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "fitness": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "hardware": [
+        "{vertical_noun} {role_suffix}"
+      ]
+    },
+    "vision_ocr": {
+      "saas-cloud": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "web3-crypto": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "ecommerce": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "healthcare": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "real-estate": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "fintech": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "legal-gov": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "edtech": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "gaming": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "media": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "supply-chain": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "cybersecurity": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "clean-energy": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "automotive": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "travel": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "food-bev": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "hr": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "govtech": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "fitness": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "hardware": [
+        "{vertical_noun} {role_suffix}"
+      ]
+    },
+    "shell_terminal": {
+      "saas-cloud": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "web3-crypto": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "ecommerce": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "healthcare": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "real-estate": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "fintech": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "legal-gov": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "edtech": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "gaming": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "media": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "supply-chain": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "cybersecurity": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "clean-energy": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "automotive": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "travel": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "food-bev": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "hr": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "govtech": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "fitness": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "hardware": [
+        "{vertical_noun} {role_suffix}"
+      ]
+    },
+    "media_transcriber": {
+      "saas-cloud": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "web3-crypto": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "ecommerce": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "healthcare": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "real-estate": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "fintech": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "legal-gov": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "edtech": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "gaming": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "media": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "supply-chain": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "cybersecurity": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "clean-energy": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "automotive": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "travel": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "food-bev": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "hr": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "govtech": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "fitness": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "hardware": [
+        "{vertical_noun} {role_suffix}"
+      ]
+    },
+    "message_dispatcher": {
+      "saas-cloud": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "web3-crypto": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "ecommerce": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "healthcare": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "real-estate": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "fintech": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "legal-gov": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "edtech": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "gaming": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "media": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "supply-chain": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "cybersecurity": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "clean-energy": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "automotive": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "travel": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "food-bev": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "hr": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "govtech": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "fitness": [
+        "{vertical_noun} {role_suffix}"
+      ],
+      "hardware": [
+        "{vertical_noun} {role_suffix}"
+      ]
+    }
+  }
+}

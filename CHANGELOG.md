@@ -41,3 +41,9 @@ Version numbers follow Semantic Versioning: https://semver.org/
   - 20 vertical entries, each with domain context, 11-13 domain terms, cited regulations (1-3 each), constraints, examples, and governance metadata.
   - 28 regulation references verified via web search on 2026-08-25; every URL was observed in an official publisher source during verification.
   - Self-review corrections: misplaced source reference replaced with a verified one; two non-standard terms corrected. Noted as `draft`.
+- 0.1.0 — Milestone M5, naming data and golden set:
+  - `samples/golden-200.json`: the 200-tile reference set for `project-strategist` from the product specification.
+  - Naming procedure (ADR-0003): nouns keyed tool-vertical, suffixes keyed tool-role, uniform template `{vertical_noun} {role_suffix}`.
+  - `naming/` data files derived deterministically by `scripts/derive-naming.ts`; `data/overrides.json`: 11 curated cells from the golden set.
+  - `scripts/name-check.ts` verification: 189/200 raw (94.5%), 200/200 with overrides, zero duplicate titles across the 10,000 combination space.
+  - Naming schema updated to the hierarchical keying. Noted as `draft`.
