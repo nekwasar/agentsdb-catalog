@@ -33,3 +33,7 @@ Version numbers follow Semantic Versioning: https://semver.org/
 - 0.1.0 — Milestone M2, tools catalog data (`data/tools.json`):
   - Ten tool entries, each with capabilities, prompt fragment, MCP tool schema, constraints, runtime, and governance metadata.
   - Glossary additions for tooling vocabulary (MCP, headless browser, sandbox, embedding, allowlist, EXIF; 10 entries). Noted as `draft`.
+- 0.1.0 — Milestone M3, roles catalog data (`data/roles.json`):
+  - 50 role entries across the 8 clusters, each with thinking style, priorities, output structure, interaction style, and tool affinity.
+  - Prose compliance pass: every sentence within the 20-word rule; prohibited-term scan clean.
+  - Self-review corrections: 78 over-length sentences reworked; one prohibited term removed. Noted as `draft`.
