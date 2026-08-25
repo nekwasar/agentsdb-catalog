@@ -37,3 +37,7 @@ Version numbers follow Semantic Versioning: https://semver.org/
   - 50 role entries across the 8 clusters, each with thinking style, priorities, output structure, interaction style, and tool affinity.
   - Prose compliance pass: every sentence within the 20-word rule; prohibited-term scan clean.
   - Self-review corrections: 78 over-length sentences reworked; one prohibited term removed. Noted as `draft`.
+- 0.1.0 — Milestone M4, verticals catalog data (`data/verticals.json`):
+  - 20 vertical entries, each with domain context, 11-13 domain terms, cited regulations (1-3 each), constraints, examples, and governance metadata.
+  - 28 regulation references verified via web search on 2026-08-25; every URL was observed in an official publisher source during verification.
+  - Self-review corrections: misplaced source reference replaced with a verified one; two non-standard terms corrected. Noted as `draft`.

@@ -132,6 +132,7 @@
               "$ref": "common.json#/$defs/sourceRefList"
             },
             {
+              "type": "array",
               "minItems": 1
             }
           ]
