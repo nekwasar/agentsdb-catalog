@@ -39,7 +39,8 @@ Version numbers follow Semantic Versioning: https://semver.org/
   - Self-review corrections: 78 over-length sentences reworked; one prohibited term removed. Noted as `draft`.
 - 0.1.0 — Milestone M4, verticals catalog data (`data/verticals.json`):
   - 20 vertical entries, each with domain context, 11-13 domain terms, cited regulations (1-3 each), constraints, examples, and governance metadata.
-  - 28 regulation references verified via web search on 2026-08-25; every URL was observed in an official publisher source during verification.
+  - 28 regulation references verified via web search on 2026-08-25.
+  - Every cited URL was observed in an official publisher source during verification.
   - Self-review corrections: misplaced source reference replaced with a verified one; two non-standard terms corrected. Noted as `draft`.
 - 0.1.0 — Milestone M5, naming data and golden set:
   - `samples/golden-200.json`: the 200-tile reference set for `project-strategist` from the product specification.
@@ -52,3 +53,7 @@ Version numbers follow Semantic Versioning: https://semver.org/
   - `scripts/compose.ts`: deterministic compiler (render, samples, drift modes).
   - Three reference compilations in `samples/compiled/`.
   - Drift test: 10,000/10,000 combinations byte-identical. Noted as `draft`.
+- 0.1.0 — Milestone M7, validation harness:
+  - Unified check battery `npm run check`. The battery has 12 checks for content, style, schema, naming, coverage, determinism, and type safety.
+  - `scripts/coverage.ts` (full 10,000-combination coverage), `scripts/diff.ts` (snapshot change detection), `scripts/sample-report.ts` (8 representative compilations).
+  - Snapshot baseline under `samples/state/`. Noted as `draft`.

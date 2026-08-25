@@ -8,7 +8,7 @@
 
 ## Context
 
-The naming procedure produces agent titles from role, tool, and vertical data. The golden set contains 200 curated titles for `project-strategist`. Inspection of the golden set shows that the final word of a title is mostly stable per tool, with a small number of vertical-based exceptions. The domain phrase in a title is specific to a tool-vertical pair.
+The naming procedure produces agent titles from role, tool, and vertical data. The golden set contains 200 curated titles for `project-strategist`. Inspection of the golden set shows a pattern. The final word of a title is mostly stable per tool. A small number of exceptions depend on the vertical. The domain phrase in a title is specific to a tool-vertical pair.
 
 Options considered:
 
@@ -22,9 +22,9 @@ Options considered:
 
 - Naming data files are keyed `tool_id` then `vertical_id` (templates, nouns) or `tool_id` then `role_id` (suffixes).
 - The uniform template for every tool-vertical pair is `{vertical_noun} {role_suffix}`.
-- The derived noun for a tool-vertical pair is the golden title minus the tool suffix. Where the golden title does not end with the tool suffix, the noun is the title minus its last word, and the golden title is recorded as an override.
+- The derived noun for a tool-vertical pair is the golden title minus the tool suffix. Where the golden title does not end with the tool suffix, the noun is the title minus its last word. The golden title is then recorded as an override.
 - The naming procedure is deterministic: it always takes the first noun, the first template, and the first suffix.
-- The verification rule: procedure output matches at least 90 percent of the golden set without overrides, and 100 percent with overrides applied.
+- The verification rule has two parts. Procedure output must match at least 90 percent of the golden set without overrides. It must match 100 percent with overrides applied.
 
 ## Consequences
 

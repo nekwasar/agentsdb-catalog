@@ -1,10 +1,20 @@
+// Requirement traceability (docs/compose.md):
+//   RLT-BASE-01 header section; RLT-BASE-02 universal tail.
+//   RLT-ROLE-01 identity sections; RLT-ROLE-02 mission and one-liner not used.
+//   RLT-VERT-01/02 domain sections; RLT-VERT-03 regulations note.
+//   RLT-TOOL-01 tool sections; RLT-TOOL-02 tool schema carried as cataloged.
+//   RLT-NAME-01 title resolution order; RLT-COMP-01/02/04 fixed order and no
+//   empty sections, no truncation; RLT-COMP-03, RLT-DRIFT-01 determinism.
 import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
-import { resolve } from "node:path";
+import { resolve, basename } from "node:path";
+import { fileURLToPath } from "node:url";
 import { createHash } from "node:crypto";
 
 const ROOT = resolve(import.meta.dirname, "..");
 
-const UNIVERSAL_TAIL = "Universal rules. Report only facts you can support. Cite the state and the source of each figure. Mark any claim you cannot verify as unverified. Never invent a name, a number, a document, or a result. When the task asks for structured output, follow the output structure above. If an action outside the allowed set is requested, state the limit and ask.";
+export const UNIVERSAL_TAIL = "Universal rules. Report only facts you can support. Cite the state and the source of each figure. Mark any claim you cannot verify as unverified. Never invent a name, a number, a document, or a result. When the task asks for structured output, follow the output structure above. If an action outside the allowed set is requested, state the limit and ask.";
+
+export const COMPILED_BUDGET = 12000;
 
 interface RoleEntry {
   id: string;
@@ -34,22 +44,22 @@ interface VerticalEntry {
   constraints: string[];
 }
 
-interface OverrideEntry {
+export interface OverrideEntry {
   combination: { role_id: string; tool_id: string; vertical_id: string };
   title: string;
 }
 
-interface NamingFiles {
+export interface NamingFiles {
   tool_templates: Record<string, Record<string, string[]>>;
   vertical_nouns: Record<string, Record<string, string[]>>;
   role_suffixes: Record<string, Record<string, string[]>>;
 }
 
-function readJson<T>(file: string): T {
+export function readJson<T>(file: string): T {
   return JSON.parse(readFileSync(resolve(ROOT, file), "utf8")) as T;
 }
 
-function listOf<T>(file: string, key: string): T[] {
+export function listOf<T>(file: string, key: string): T[] {
   const root = readJson<Record<string, unknown>>(file);
   const value = root[key];
   if (!Array.isArray(value)) {
@@ -58,7 +68,7 @@ function listOf<T>(file: string, key: string): T[] {
   return value as T[];
 }
 
-function entryOf<T extends { id: string }>(entries: T[], id: string, label: string): T {
+export function entryOf<T extends { id: string }>(entries: T[], id: string, label: string): T {
   const entry = entries.find((candidate) => candidate.id === id);
   if (!entry) {
     throw new Error(`${label} not found: ${id}`);
@@ -66,7 +76,15 @@ function entryOf<T extends { id: string }>(entries: T[], id: string, label: stri
   return entry;
 }
 
-function resolveTitle(roleId: string, toolId: string, verticalId: string, naming: NamingFiles): string {
+export function loadNaming(): NamingFiles {
+  return {
+    tool_templates: readJson<NamingFiles["tool_templates"]>("naming/templates.json"),
+    vertical_nouns: readJson<NamingFiles["vertical_nouns"]>("naming/vertical_nouns.json"),
+    role_suffixes: readJson<NamingFiles["role_suffixes"]>("naming/role_suffixes.json"),
+  };
+}
+
+export function resolveTitle(roleId: string, toolId: string, verticalId: string, naming: NamingFiles): string {
   const overrides = listOf<OverrideEntry>("data/overrides.json", "overrides");
   const curated = overrides.find((entry) => {
     const c = entry.combination;
@@ -81,7 +99,7 @@ function resolveTitle(roleId: string, toolId: string, verticalId: string, naming
   return template.replace("{vertical_noun}", noun).replace("{role_suffix}", suffix);
 }
 
-function compose(roleId: string, toolId: string, verticalId: string, naming: NamingFiles): string {
+export function compose(roleId: string, toolId: string, verticalId: string, naming: NamingFiles): string {
   const roles = listOf<RoleEntry>("data/roles.json", "roles");
   const tools = listOf<ToolEntry>("data/tools.json", "tools");
   const verticals = listOf<VerticalEntry>("data/verticals.json", "verticals");
@@ -120,7 +138,7 @@ function hashOf(text: string): string {
   return createHash("sha256").update(text).digest("hex");
 }
 
-function matrix(): Array<[string, string, string]> {
+export function matrix(): Array<[string, string, string]> {
   const roles = listOf<RoleEntry>("data/roles.json", "roles");
   const tools = listOf<ToolEntry>("data/tools.json", "tools");
   const verticals = listOf<VerticalEntry>("data/verticals.json", "verticals");
@@ -137,11 +155,7 @@ function matrix(): Array<[string, string, string]> {
 
 function run(): void {
   const mode = process.argv[2] === "--mode" ? (process.argv[3] ?? "render") : "render";
-  const naming: NamingFiles = {
-    tool_templates: readJson<NamingFiles["tool_templates"]>("naming/templates.json"),
-    vertical_nouns: readJson<NamingFiles["vertical_nouns"]>("naming/vertical_nouns.json"),
-    role_suffixes: readJson<NamingFiles["role_suffixes"]>("naming/role_suffixes.json"),
-  };
+  const naming = loadNaming();
 
   if (mode === "drift") {
     const combinations = matrix();
@@ -196,4 +210,7 @@ function run(): void {
   process.exitCode = 1;
 }
 
-run();
+const isMain = process.argv[1] !== undefined && basename(fileURLToPath(import.meta.url)) === basename(process.argv[1]);
+if (isMain) {
+  run();
+}

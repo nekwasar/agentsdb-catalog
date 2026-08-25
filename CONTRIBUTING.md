@@ -32,7 +32,7 @@ Example: `docs(standards): add glossary definition for agent configuration`
 1. State the change in one sentence.
 2. If the change affects a documented rule or architecture, record a decision record in `docs/decisions/` BEFORE the change. The record must be accepted before the change is reviewed.
 3. Make the change.
-4. Run validation. The validation harness is introduced in milestone M7. Until then, the review checklist in `docs/review/checklist.md` is the acceptance gate.
+4. Run validation. Run `npm run check`. All 12 checks must pass. The review checklist in `docs/review/checklist.md` completes the gate.
 5. Update `CHANGELOG.md`.
 6. Request review. The change is closed only after the reviewer signs the checklist.
 

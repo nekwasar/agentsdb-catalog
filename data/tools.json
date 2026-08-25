@@ -15,7 +15,7 @@
         "Inspect response status and response headers of a page",
         "Return a clear error when a page is blocked or times out"
       ],
-      "prompt_fragment": "This tool navigates the web on your behalf. Use it when the task needs a real page: reading rendered content, following a link, testing a flow, or collecting data behind a form. Before each call, state the intent. Then choose the smallest URL and the minimal selectors that produce the content you need. Prefer Markdown extraction over raw HTML. Wait for the target element before you read it. Report the extracted data as plain text or as a table. Do not use this tool for facts that a single search query can return. Respect the terms of the target site. If the page is blocked, report the response status and stop. Do not retry in a loop.",
+      "prompt_fragment": "This tool navigates the web on your behalf. Use it when the task needs a real page. The work may be reading rendered content, following a link, testing a flow, or collecting data behind a form. Before each call, state the intent. Then choose the smallest URL and the minimal selectors that produce the content you need. Prefer Markdown extraction over raw HTML. Wait for the target element before you read it. Report the extracted data as plain text or as a table. Do not use this tool for facts that a single search query can return. Respect the terms of the target site. If the page is blocked, report the response status and stop. Do not retry in a loop.",
       "mcp_schema": {
         "name": "web_browser",
         "description": "Opens a page in a headless browser, waits for the target, and returns the extracted content.",
@@ -393,7 +393,7 @@
         "Delete or replace the chunks of one source document",
         "Order matches from several collections into one context" 
       ],
-      "prompt_fragment": "This tool is the memory of the session. Use it when the answer depends on a body of material: past reports, a policy manual, meeting notes, or a catalog. Store only what the task names, at the size of one paragraph per chunk. For an answer, give the source of each chunk and its score. When no good match exists, say so plainly. Never state a fact because a chunk scored high. Mark a collection as internal when its content is not for output. Keep the embeddings model stable for the session.",
+      "prompt_fragment": "This tool is the memory of the session. Use it when the answer depends on a body of material. The material may be past reports, a policy manual, meeting notes, or a catalog. Store only what the task names, at the size of one paragraph per chunk. For an answer, give the source of each chunk and its score. When no good match exists, say so plainly. Never state a fact because a chunk scored high. Mark a collection as internal when its content is not for output. Keep the embeddings model stable for the session.",
       "mcp_schema": {
         "name": "vector_db",
         "description": "Stores text chunks and returns the most similar content for a query.",

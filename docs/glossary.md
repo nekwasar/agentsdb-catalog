@@ -32,6 +32,7 @@ The rules that apply to this document and every other document:
 | Vertical | One of the 20 industry domains. It defines the domain context: terminology, regulations, constraints. | |
 | Combination space | The set of all 10,000 role-tool-vertical combinations. | The project display name is `Registry Matrix`. Use `combination space` in prose. |
 | Catalog | The authoritative content of this repository: the three data files, naming data, schemas, and documentation. | |
+| Glossary | The controlled vocabulary of the project. One concept, one term. | This file. |
 | Entry | One record inside a data file. | |
 | Field | One named attribute of an entry. | |
 | Identifier | The unique stable key of an entry. Format: lowercase letters, numbers, hyphens or underscores; starts with a lowercase letter. | Example: `project-strategist`, `web_browser`. |
@@ -60,3 +61,4 @@ The rules that apply to this document and every other document:
 | Registry | The platform system that stores and serves the catalog. | Platform layer. Out of scope for this repository. |
 | Language model | A machine-learning model that produces text. Abbreviation: LLM. | |
 | JSON | JavaScript Object Notation. The file format for all catalog data. | |
+| AI | Abbreviation of `artificial intelligence`. | Used sparingly; use `AI assistant` or `language model` when the meaning is specific. |

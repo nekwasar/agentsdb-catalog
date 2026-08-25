@@ -39,6 +39,7 @@ This checklist is the acceptance gate for every change. The reviewer completes i
 
 ## 6. Evidence
 
+- [ ] `npm run check` passes with all 12 checks green.
 - [ ] The change report lists the commands executed and their output.
 - [ ] The change report lists all files changed.
 - [ ] The status of each deliverable is stated.

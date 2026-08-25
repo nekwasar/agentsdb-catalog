@@ -11,7 +11,13 @@
     "validate": "tsx scripts/validate.ts",
     "validate:fixtures": "tsx scripts/validate.ts --mode fixtures",
     "compose": "tsx scripts/compose.ts --mode samples",
-    "compose:drift": "tsx scripts/compose.ts --mode drift"
+    "compose:drift": "tsx scripts/compose.ts --mode drift",
+    "coverage": "tsx scripts/coverage.ts",
+    "diff": "tsx scripts/diff.ts",
+    "diff:snapshot": "tsx scripts/diff.ts --mode snapshot",
+    "reports": "tsx scripts/sample-report.ts",
+    "check": "tsx scripts/check.ts",
+    "namecheck": "tsx scripts/name-check.ts"
   },
   "devDependencies": {
     "@types/node": "^22.10.0",

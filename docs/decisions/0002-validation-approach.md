@@ -8,7 +8,7 @@
 
 ## Context
 
-The catalog data must be validated against two contracts: the JSON Schema documents (the published contract of each data file) and cross-file rules (identifier uniqueness, reference integrity).
+The catalog data must be validated against two contracts. The first contract is the JSON Schema documents. They are the published contract of each data file. The second contract is the cross-file rules. They cover identifier uniqueness and reference integrity.
 
 Options considered:
 
