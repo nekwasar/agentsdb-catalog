@@ -26,8 +26,8 @@ This checklist governs the release of the catalog. The release is versioned by S
 
 | Item | Value |
 | --- | --- |
-| Release version | |
-| Release date | |
-| Reviewer | |
-| Verdict | `approved` or `rejected` |
-| Notes | |
+| Release version | 0.1.0 |
+| Release date | 2026-08-25 |
+| Reviewer | nekwasar |
+| Verdict | approved |
+| Notes | Sign-off recorded on the catalog layer. Platform layer moves to a separate repository. |
